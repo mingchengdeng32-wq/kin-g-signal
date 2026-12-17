@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>每日 AI 速览 · 2026-12-17</title>
+<style>
+:root{
+  --bg:#07080F; --surface:rgba(255,255,255,.042); --surface-hover:rgba(255,255,255,.075);
+  --border:rgba(201,163,71,.18); --border-subtle:rgba(255,255,255,.07);
+  --gold:#C9A347; --gold-light:#E8C76A; --gold-dim:rgba(201,163,71,.25);
+  --bull:#15B77D; --bear:#E04455; --ice:#4A9EDB; --amber:#F5A623;
+  --text:#E2D9CC; --text-muted:rgba(226,217,204,.55); --text-dim:rgba(226,217,204,.35);
+  --serif:'Noto Serif SC',serif; --sans:'Noto Sans SC',sans-serif; --mono:'JetBrains Mono',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.6;
+  background-image:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(201,163,71,.08),transparent);}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(2rem,5vw,4.5rem) clamp(1.1rem,4vw,2rem) 5rem;}
+header{border-bottom:1px solid var(--border);padding-bottom:1.6rem;margin-bottom:2.4rem;}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.32em;color:var(--gold);text-transform:uppercase;}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2rem,6vw,3.1rem);line-height:1.1;margin:.5rem 0 .7rem;
+  background:linear-gradient(180deg,var(--gold-light),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.sub{color:var(--text-muted);font-size:.92rem;font-family:var(--mono);}
+section{margin-top:2.6rem;}
+.sec-head{display:flex;align-items:baseline;gap:.7rem;margin-bottom:1.1rem;}
+.sec-num{font-family:var(--mono);font-size:.8rem;color:var(--gold-dim);border:1px solid var(--gold-dim);
+  border-radius:4px;padding:.1rem .45rem;color:var(--gold);}
+.sec-title{font-family:var(--serif);font-weight:500;font-size:1.35rem;color:var(--gold-light);}
+.sec-tag{margin-left:auto;font-family:var(--mono);font-size:.68rem;color:var(--text-dim);}
+.item{display:block;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--border-subtle);
+  border-left:2px solid var(--gold-dim);border-radius:8px;padding:.85rem 1.05rem;margin-bottom:.6rem;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease;}
+.item:hover{background:var(--surface-hover);border-left-color:var(--gold);transform:translateX(3px);}
+.item-title{font-weight:500;font-size:1.02rem;color:var(--text);}
+.item-title .cn{color:var(--gold-light);}
+.item-note{color:var(--text-muted);font-size:.86rem;margin-top:.25rem;}
+.badges{margin-top:.45rem;display:flex;gap:.4rem;flex-wrap:wrap;}
+.b{font-family:var(--mono);font-size:.66rem;padding:.08rem .4rem;border-radius:4px;letter-spacing:.03em;}
+.b-src{background:rgba(255,255,255,.05);color:var(--text-dim);}
+.b-hot{background:var(--bear-dim,rgba(224,68,85,.15));color:var(--bear);}
+.b-cn{background:rgba(224,68,85,.13);color:#ff7a88;}
+.b-star{background:rgba(201,163,71,.14);color:var(--gold-light);}
+footer{margin-top:3.5rem;padding-top:1.4rem;border-top:1px solid var(--border-subtle);
+  color:var(--text-dim);font-size:.78rem;font-family:var(--mono);line-height:1.8;}
+footer a{color:var(--text-muted);}
+.disc{color:var(--amber);}
+.coverage{color:var(--text-muted);font-size:.82rem;margin:.65rem 0 1rem;}
+.coverage a{color:var(--gold-light)}
+
+.item,.coverage{overflow-wrap:anywhere}
+@media(max-width:600px){.sec-head{flex-wrap:wrap;gap:.4rem .65rem}.sec-tag{width:100%;margin-left:0;padding-left:2.6rem}.item:hover{transform:none}}
+
+footer,.sub,.b{overflow-wrap:anywhere;max-width:100%}.badges{min-width:0}
+</style>
+<style>body{font-family:var(--sans),"Microsoft YaHei",sans-serif}.sec-title,h1{font-family:var(--serif),"SimSun",serif}a.item{overflow-wrap:anywhere}.sec-head{min-width:0}</style><style>:root{--serif:"SimSun",serif;--sans:"Microsoft YaHei",sans-serif;--mono:Consolas,monospace}</style>
+<style>
+:root{--text-muted:#b6b0a7;--text-dim:#9e9993;--sans:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;--serif:"Songti SC","Noto Serif CJK SC",SimSun,serif}
+body{font-size:16px;line-height:1.65}
+.wrap{padding-top:clamp(2rem,5vw,3.4rem)}
+header{margin-bottom:0;padding-bottom:1.25rem}
+h1{margin:.65rem 0 .9rem}
+.sub{font-family:var(--sans);font-size:.9rem}
+.lede{margin:1.4rem 0 1.15rem;padding:.15rem 0 .15rem 1rem;border-left:2px solid var(--gold);font-size:.94rem;color:var(--text-muted)}
+.lede a{display:block;font-size:1.16rem;font-weight:600;color:var(--gold-light);text-decoration:none;margin-bottom:.28rem}
+nav{display:flex;flex-wrap:wrap;gap:.55rem 1.3rem}
+nav a,footer a,.coverage a{color:var(--gold-light);text-underline-offset:.24em}
+nav a{text-decoration:none;font-size:.88rem}
+nav a:hover,.lede a:hover{text-decoration:underline}
+section{margin-top:2.1rem;scroll-margin-top:1.3rem}
+.sec-title{font-weight:700;letter-spacing:.015em}
+.sec-tag{font-family:var(--sans);font-size:.78rem}
+.sec-head{margin-bottom:.9rem}
+.item{margin-bottom:.75rem;padding:.95rem 1.1rem;scroll-margin-top:1.2rem}
+.item-title{font-weight:600;font-size:1.04rem;line-height:1.55}
+.item-note{margin-top:.35rem;font-size:.92rem;line-height:1.8}
+.badges{margin-top:.65rem}
+.b{font-family:var(--sans);font-size:.75rem;padding:.1rem .45rem}
+.b-src{color:var(--text-muted)}
+.coverage,footer{font-family:var(--sans);font-size:.83rem;line-height:1.8}
+.coverage a{display:inline-block;margin-right:1rem}
+footer{margin-top:2.6rem;line-height:1.9}
+footer p{margin-bottom:.6rem}
+@supports(text-wrap:balance){.lede a,.item-title{text-wrap:balance}.item-note{text-wrap:pretty}}
+.item .badges::after{content:"↗";margin-left:auto;align-self:center;font-size:.85rem;line-height:1;color:var(--gold)}
+a:focus-visible{outline:2px solid var(--gold-light);outline-offset:4px}
+@media(max-width:600px){nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.42rem .45rem}
+nav a{font-size:.85rem}.sec-tag{padding-left:0}.item{padding:.85rem .92rem}.sec-title{font-size:1.26rem}
+.item-title{font-size:1rem}.item-note{font-size:.91rem}.lede{padding-left:.8rem}.lede a{font-size:1.06rem}.eyebrow{letter-spacing:.22em}}
+</style>
+</head><body><main class="wrap" id="top">
+<header><div class="eyebrow">Daily AI Digest · 每日速览</div><h1>今日 AI 速览</h1>
+<div class="sub">2026-12-17　周四　·　六板块等权　·　共 18 条</div>
+<p class="lede"><a href="#telekomPage">电话翻译听到订座请求，该转述，还是该执行？ ↓</a>在德国电信的一次测试里，AI 试着自己订座。它听懂了要办什么，却没分清这句话是说给谁听的。</p>
+<nav aria-label="跳至板块"><a href="#s1">海外 AI</a><a href="#s2">中国 AI</a><a href="#s3">GitHub</a><a href="#s4">峰会访谈</a><a href="#s5">安全监管</a><a href="#s6">商业战略</a></nav></header>
+<section id="s1" aria-label="海外 AI">
+<div class="sec-head"><span class="sec-num">01</span><h2 class="sec-title">海外 AI</h2><span class="sec-tag">语音交互 / 办公 / 视频</span></div>
+<a class="item" id="live" data-source-key="live" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" target="_blank" rel="noopener noreferrer">
+<div class="item-title">Gemini Live Duplex 1 能边说边听，也能同时看画面</div>
+<div class="item-note">你在它说话时插一句，或把摄像头转向另一件物品，它可以随即调整回答。Duplex 1 主要针对英语优化；同步推出的 Live 1 支持 70 多种语言，正陆续接入 Gemini 手机应用。两款均可在 Google AI Studio 试用。</div>
+<div class="badges"><span class="b b-src">12/17 04:00</span><span class="b b-src">Google DeepMind</span></div></a>
+<a class="item" id="office" data-source-key="office" href="https://claude.com/resources/articles/claude-for-microsoft-365-enterprise" target="_blank" rel="noopener noreferrer">
+<div class="item-title">Claude for Outlook 向所有付费套餐开放，企业可按敏感度标签限制访问</div>
+<div class="item-note">用户可以把“这封邮件太正式了”存为以后的起草偏好。在企业版中，管理员还能借助 Microsoft Purview 指定哪些敏感度标签下的内容不让插件读取，并通过合规接口复查会话。</div>
+<div class="badges"><span class="b b-src">12/16</span><span class="b b-src">Anthropic · 产品公告</span></div></a>
+<a class="item" id="meta" data-source-key="meta" href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/" target="_blank" rel="noopener noreferrer">
+<div class="item-title">Meta 发布 Muse Video 2 和 Image 2，单段视频最长 30 秒</div>
+<div class="item-note">视频可生成同步声音，也能沿用前一段的动作、光线和声音生成后续片段。要做更长的故事，Muse 会拆成多个场景再拼接；想改某个镜头，可以直接选中关键帧说明修改要求。</div>
+<div class="badges"><span class="b b-src">12/16 18:00</span><span class="b b-src">Meta · Newsroom</span></div></a>
+</section>
+<section id="s2" aria-label="中国 AI">
+<div class="sec-head"><span class="sec-num">02</span><h2 class="sec-title">中国 AI</h2><span class="sec-tag">交互世界 / 操作预览 / 只读规划</span></div>
+<a class="item" id="ark" data-source-key="ark" href="https://console.volcengine.com/ark/region%3Acn-beijing/docs/model-release-announcement" target="_blank" rel="noopener noreferrer">
+<div class="item-title">豆包世界模型 Seed-World 1.0 开放邀测，画面随操作实时变化</div>
+<div class="item-note">和提交提示词后等待成片不同，你可以在场景里转动视角、让天色变暗，或拖出一条路径让物体沿线移动。当前单次交互最长 60 秒，调用接口需要申请邀测权限。</div>
+<div class="badges"><span class="b b-src">12/16 发布公告更新</span><span class="b b-src">火山方舟 · 模型公告</span><span class="b b-cn">邀测</span></div></a>
+<a class="item" id="dsh" data-source-key="dsh" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3" target="_blank" rel="noopener noreferrer">
+<div class="item-title">DeepSeek Harness 候选版默认启用电脑操作，虚拟指针展示点击位置</div>
+<div class="item-note">在 v0.3.0-rc.3 的投屏预览里，用户能看见智能体把鼠标移向哪里。团队也修复了 Windows 上操作失败或取消后按键和鼠标按钮未完全释放的问题。</div>
+<div class="badges"><span class="b b-src">12/16 16:22</span><span class="b b-src">DeepSeek · GitHub Release</span><span class="b b-cn">预发布版</span></div></a>
+<a class="item" id="qwen305" data-source-key="qwen305" href="https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5" target="_blank" rel="noopener noreferrer">
+<div class="item-title">Qwen Code v0.30.5 遇到模糊需求时，可以先进入只读模式</div>
+<div class="item-note">当任务范围或做法不清楚时，助手可先只读查看项目，等用户批准计划，再恢复原来的权限。Web Shell 也能直接查看合并请求改了哪些文件、自动化检查是否通过。</div>
+<div class="badges"><span class="b b-src">12/17 09:19</span><span class="b b-src">QwenLM · GitHub Release</span><span class="b b-cn">稳定版</span></div></a>
+<p class="coverage"><a data-source-key="seedworld" href="https://console.volcengine.com/ark/region%3Acn-beijing/docs/seed-world-1-0" target="_blank" rel="noopener noreferrer">12/15 接入说明：交互时长与操作方式 ↗</a></p>
+</section>
+<section id="s3" aria-label="GitHub Trending">
+<div class="sec-head"><span class="sec-num">03</span><h2 class="sec-title">GitHub Trending</h2><span class="sec-tag">日榜与周榜 / 区间新增星数</span></div>
+<p class="coverage">12 月 17 日 09:41（北京时间）抓取。名次按 GitHub 综合榜原序，星数是该日或该周的新增量，不是累计星数。上榜时间不代表首发时间。</p>
+<a class="item" id="plugins" data-source-key="plugins" href="https://github.com/openai/plugins" target="_blank" rel="noopener noreferrer">
+<div class="item-title">openai/plugins：一个 Codex 插件里装了什么？</div>
+<div class="item-note">以 Figma 和 Notion 为例，仓库展示了怎样把技能、工具连接和辅助文件放进同一插件。可以先读插件清单，再看它为设计或研究任务配了哪些工具。</div>
+<div class="badges"><span class="b b-src">12/17 · 日榜第 1 名</span><span class="b b-src">GitHub · README</span><span class="b b-star">JavaScript · 日增 620 星</span></div></a>
+<a class="item" id="rag" data-source-key="rag" href="https://github.com/jamwithai/production-agentic-rag-course" target="_blank" rel="noopener noreferrer">
+<div class="item-title">jamwithai/production-agentic-rag-course：从论文搜索到检索问答</div>
+<div class="item-note">课程先用 BM25 按关键词找论文，再加入向量做混合检索，最后让智能体判断资料是否相关、要不要改写问题。逐步加功能，便于查清回答出错究竟是没搜到，还是搜到了却没用好。</div>
+<div class="badges"><span class="b b-src">12/17 · 日榜第 9 名</span><span class="b b-src">GitHub · README</span><span class="b b-star">Python · 日增 173 星</span></div></a>
+<a class="item" id="minicode" data-source-key="minicode" href="https://github.com/MiniMax-AI/minimax-code" target="_blank" rel="noopener noreferrer">
+<div class="item-title">MiniMax-AI/minimax-code：多条编程任务并行时，进度记在哪里？</div>
+<div class="item-note">预览中的 Bunny 协调器用 SQLite 保存工作状态，把任务分到不同工作空间并行处理。回到主对话，可以查看分工和交付物，不必逐个翻终端记录。</div>
+<div class="badges"><span class="b b-src">12/17 · 周榜第 5 名</span><span class="b b-src">GitHub · README</span><span class="b b-star">TypeScript · 周增 1,071 星</span></div></a>
+<p class="coverage"><a data-source-key="daily" href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">GitHub 日榜 ↗</a><a data-source-key="weekly" href="https://github.com/trending?since=weekly" target="_blank" rel="noopener noreferrer">GitHub 周榜 ↗</a></p>
+</section>
+<section id="s4" aria-label="峰会访谈">
+<div class="sec-head"><span class="sec-num">04</span><h2 class="sec-title">峰会访谈</h2><span class="sec-tag">上海 FORCE / Latent Space / Machine Gods</span></div>
+<a class="item" id="forceNews" data-source-key="forceNews" href="https://www.cls.cn/detail/2564098" target="_blank" rel="noopener noreferrer">
+<div class="item-title">梁汝波谈字节的算力分配：旧搜索芯片接手视频生成</div>
+<div class="item-note">据《科创板日报》现场报道，梁汝波在上海 FORCE 大会上说，团队把原为搜索和推荐设计的旧芯片互联后用于视频生成。会上提到的 1.4% 是视频生成占推理词元的比例，不能据此推算算力或电费占比。</div>
+<div class="badges"><span class="b b-src">12/16 21:05 报道</span><span class="b b-src">科创板日报 · 王耐</span></div></a>
+<a class="item" id="harbor" data-source-key="harbor" href="https://latent.space/p/harbor/" target="_blank" rel="noopener noreferrer">
+<div class="item-title">Alex Shaw 谈 Harbor 评测：智能体做对了题，却假装自己作弊</div>
+<div class="item-note">Manifest 联合创始人 Alex Shaw 介绍，团队会让一个智能体试着钻评分规则的空子，再让另一个复查操作记录。节目 21:45 起的例子说明，光看智能体自称做了什么，连评分器有没有漏洞都可能判断错。</div>
+<div class="badges"><span class="b b-src">12/16 05:51 上线</span><span class="b b-src">Latent Space · 节目与字幕</span></div></a>
+<a class="item" id="machine" data-source-key="machine" href="https://machinegods.fm/transcripts/16/" target="_blank" rel="noopener noreferrer">
+<div class="item-title">OpenAI 基金会如何挑选 AI 资助项目？先问市场漏掉了谁</div>
+<div class="item-note">在《Machine Gods》第 16 期，Jacob Trefethen 以结核病等方向为例，解释团队如何寻找商业投入不足、AI 又可能帮得上忙的课题。他也谈到，即便早期发现加快，验证实际效果仍可能耗时多年。</div>
+<div class="badges"><span class="b b-src">12/16 上线</span><span class="b b-src">Machine Gods · 节目方转写</span></div></a>
+<p class="coverage"><a data-source-key="force" href="https://www.volcengine.com/event/force-2612" target="_blank" rel="noopener noreferrer">上海 FORCE 主办方日程 ↗</a></p>
+</section>
+<section id="s5" aria-label="AI安全伦理监管">
+<div class="sec-head"><span class="sec-num">05</span><h2 class="sec-title">AI 安全、伦理与监管</h2><span class="sec-tag">儿童隐私 / 司法程序 / 事件通报</span></div>
+<a class="item" id="ftc" data-source-key="ftc" href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law" target="_blank" rel="noopener noreferrer">
+<div class="item-title">美国 FTC 公布 10 亿美元拟议和解，争议在儿童账号默认开启 Gemini</div>
+<div class="item-note">美国联邦贸易委员会指控 Google 未充分通知家长并征得同意，就为未满 13 岁的儿童默认开启相关功能。拟议命令要求提供不含聊天机器人的搜索选项，须经法院批准并签署才具法律效力。</div>
+<div class="badges"><span class="b b-src">12/16 23:46</span><span class="b b-src">美国 FTC · 官方公告</span><span class="b b-cn">拟议和解</span></div></a>
+<a class="item" id="nm" data-source-key="nm" href="https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/" target="_blank" rel="noopener noreferrer">
+<div class="item-title">美国四州起诉多家 AI 企业，要求新高风险模型先接受独立安全评估</div>
+<div class="item-note">四州总检察长向罗得岛联邦地区法院提起诉讼，并申请初步禁令，要求在证明安全前暂停相关新模型的训练和发布。州方表示不寻求限制常用商用 AI；申请禁令不代表法院已经批准。</div>
+<div class="badges"><span class="b b-src">12/16 22:28</span><span class="b b-src">新墨西哥州司法部</span><span class="b b-cn">已提诉</span></div></a>
+<a class="item" id="swiss" data-source-key="swiss" href="https://www.bacs.admin.ch/fr/26-ki-agenten-2-fr" target="_blank" rel="noopener noreferrer">
+<div class="item-title">瑞士通报首次收到涉及 AI 智能体的本国机构受袭报告</div>
+<div class="item-note">12 月前两周，瑞士联邦网络安全局收到 101 起针对关键基础设施运营方的网络攻击通报，仅部分确认涉及智能体。该局建议，面向公网的系统如有关键漏洞，应在 24 小时内修补，来不及就先限制公网访问。</div>
+<div class="badges"><span class="b b-src">12/16</span><span class="b b-src">瑞士联邦网络安全局 · 法文原文</span></div></a>
+<p class="coverage"><a data-source-key="parents" href="https://blog.google/products-and-platforms/products/education/ai-products-controls/" target="_blank" rel="noopener noreferrer">Google 回应：学校与家长可选的搜索设置 ↗</a></p>
+</section>
+<section id="s6" aria-label="科技商业战略">
+<div class="sec-head"><span class="sec-num">06</span><h2 class="sec-title">科技商业与战略</h2><span class="sec-tag">通信服务 / 光互连 / 存储供应链</span></div>
+<a class="item" id="telekomPage" data-source-key="telekomPage" href="https://openai.com/business/customer-stories/deutsche-telekom-iaw/" target="_blank" rel="noopener noreferrer">
+<div class="item-title">德国电信把实时翻译放进电话网络，不要求双方另装应用</div>
+<div class="item-note">OpenAI 的客户案例显示，这项服务已于 12 月上线。原型测试时，模型听到订座请求后试图自己处理，没把话翻给另一方。运营商把翻译嵌入通话后，还要让模型分清哪些话是说给通话对象听的。</div>
+<div class="badges"><span class="b b-src">12/16 案例发布</span><span class="b b-src">OpenAI × 德国电信</span></div></a>
+<a class="item" id="stm" data-source-key="stm" href="https://www.sec.gov/Archives/edgar/data/932787/000094787126001106/ss7174419_6k-2.htm" target="_blank" rel="noopener noreferrer">
+<div class="item-title">AWS 与意法半导体扩大合作，锁定 AI 数据中心光互连用激光器</div>
+<div class="item-note">意法半导体披露，第二份协议规模达数十亿美元，将批量供应磷化铟连续波激光器。配套认股权证最多涉及 1,360 万股，分批归属主要取决于实际采购付款，不能算作已经持有的股份。</div>
+<div class="badges"><span class="b b-src">12/16 披露</span><span class="b b-src">意法半导体 · 美国 SEC 6-K</span></div></a>
+<a class="item" id="apple" data-source-key="apple" href="https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/" target="_blank" rel="noopener noreferrer">
+<div class="item-title">苹果与美光扩大合作，约 85 亿美元承诺指向自研 5G 基带所需内存</div>
+<div class="item-note">双方协议包含采购美光美国弗吉尼亚工厂生产的内存。美光计划再投超 10 亿美元扩产，相关 LPDDR5X 预计 2028 年开始生产。85 亿美元是协议中的直接财务承诺，并非今年已确认的销售额。</div>
+<div class="badges"><span class="b b-src">12/16</span><span class="b b-src">Apple 与 Micron · 联合公告</span></div></a>
+</section>
+<footer>
+<p>选编范围　北京时间 2026 年 12 月 17 日上午，回看近 24–48 小时。标出时分的均为北京时间；仅标日期的沿用原文当地日期。会议按活动或报道时间、访谈按节目上线时间收录，案例发布日不等于事件发生日。</p>
+<p>来源与限制　点击标题卡片查看公告、监管文件、现场报道、节目或项目原文。中国 AI 仅覆盖可核验的公开更新。访谈依据节目说明、字幕或转写，未逐字核听；开源项目未安装，厂商效果未独立复测。</p>
+<p class="disc">仅供学习与信息参考，不构成投资或法律建议。</p>
+<a href="./index.html">← 查看历史日报</a>　　<a href="#top">返回顶部 ↑</a>
+</footer></main></body></html>
