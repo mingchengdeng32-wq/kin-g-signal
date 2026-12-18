@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>每日 AI 速览 · 2026-12-18</title>
+<style>
+:root{
+  --bg:#07080F; --surface:rgba(255,255,255,.042); --surface-hover:rgba(255,255,255,.075);
+  --border:rgba(201,163,71,.18); --border-subtle:rgba(255,255,255,.07);
+  --gold:#C9A347; --gold-light:#E8C76A; --gold-dim:rgba(201,163,71,.25);
+  --bull:#15B77D; --bear:#E04455; --ice:#4A9EDB; --amber:#F5A623;
+  --text:#E2D9CC; --text-muted:rgba(226,217,204,.55); --text-dim:rgba(226,217,204,.35);
+  --serif:'Noto Serif SC',serif; --sans:'Noto Sans SC',sans-serif; --mono:'JetBrains Mono',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.6;
+  background-image:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(201,163,71,.08),transparent);}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(2rem,5vw,4.5rem) clamp(1.1rem,4vw,2rem) 5rem;}
+header{border-bottom:1px solid var(--border);padding-bottom:1.6rem;margin-bottom:2.4rem;}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.32em;color:var(--gold);text-transform:uppercase;}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2rem,6vw,3.1rem);line-height:1.1;margin:.5rem 0 .7rem;
+  background:linear-gradient(180deg,var(--gold-light),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.sub{color:var(--text-muted);font-size:.92rem;font-family:var(--mono);}
+section{margin-top:2.6rem;}
+.sec-head{display:flex;align-items:baseline;gap:.7rem;margin-bottom:1.1rem;}
+.sec-num{font-family:var(--mono);font-size:.8rem;color:var(--gold-dim);border:1px solid var(--gold-dim);
+  border-radius:4px;padding:.1rem .45rem;color:var(--gold);}
+.sec-title{font-family:var(--serif);font-weight:500;font-size:1.35rem;color:var(--gold-light);}
+.sec-tag{margin-left:auto;font-family:var(--mono);font-size:.68rem;color:var(--text-dim);}
+.item{display:block;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--border-subtle);
+  border-left:2px solid var(--gold-dim);border-radius:8px;padding:.85rem 1.05rem;margin-bottom:.6rem;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease;}
+.item:hover{background:var(--surface-hover);border-left-color:var(--gold);transform:translateX(3px);}
+.item-title{font-weight:500;font-size:1.02rem;color:var(--text);}
+.item-title .cn{color:var(--gold-light);}
+.item-note{color:var(--text-muted);font-size:.86rem;margin-top:.25rem;}
+.badges{margin-top:.45rem;display:flex;gap:.4rem;flex-wrap:wrap;}
+.b{font-family:var(--mono);font-size:.66rem;padding:.08rem .4rem;border-radius:4px;letter-spacing:.03em;}
+.b-src{background:rgba(255,255,255,.05);color:var(--text-dim);}
+.b-hot{background:var(--bear-dim,rgba(224,68,85,.15));color:var(--bear);}
+.b-cn{background:rgba(224,68,85,.13);color:#ff7a88;}
+.b-star{background:rgba(201,163,71,.14);color:var(--gold-light);}
+footer{margin-top:3.5rem;padding-top:1.4rem;border-top:1px solid var(--border-subtle);
+  color:var(--text-dim);font-size:.78rem;font-family:var(--mono);line-height:1.8;}
+footer a{color:var(--text-muted);}
+.disc{color:var(--amber);}
+.coverage{color:var(--text-muted);font-size:.82rem;margin:.65rem 0 1rem;}
+.coverage a{color:var(--gold-light)}
+
+.item,.coverage{overflow-wrap:anywhere}
+@media(max-width:600px){.sec-head{flex-wrap:wrap;gap:.4rem .65rem}.sec-tag{width:100%;margin-left:0;padding-left:2.6rem}.item:hover{transform:none}}
+
+footer,.sub,.b{overflow-wrap:anywhere;max-width:100%}.badges{min-width:0}
+</style>
+<style>body{font-family:var(--sans),"Microsoft YaHei",sans-serif}.sec-title,h1{font-family:var(--serif),"SimSun",serif}a.item{overflow-wrap:anywhere}.sec-head{min-width:0}</style><style>:root{--serif:"SimSun",serif;--sans:"Microsoft YaHei",sans-serif;--mono:Consolas,monospace}</style>
+<style>
+:root{--text-muted:#b6b0a7;--text-dim:#9e9993;--sans:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;--serif:"Songti SC","Noto Serif CJK SC",SimSun,serif}
+body{font-size:16px;line-height:1.65}
+.wrap{padding-top:clamp(2rem,5vw,3.4rem)}
+header{margin-bottom:0;padding-bottom:1.25rem}
+h1{margin:.65rem 0 .9rem}
+.sub{font-family:var(--sans);font-size:.9rem}
+.lede{margin:1.4rem 0 1.15rem;padding:.15rem 0 .15rem 1rem;border-left:2px solid var(--gold);font-size:.94rem;color:var(--text-muted)}
+.lede a{display:block;font-size:1.16rem;font-weight:600;color:var(--gold-light);text-decoration:none;margin-bottom:.28rem}
+nav{display:flex;flex-wrap:wrap;gap:.55rem 1.3rem}
+nav a,footer a,.coverage a{color:var(--gold-light);text-underline-offset:.24em}
+nav a{text-decoration:none;font-size:.88rem}
+nav a:hover,.lede a:hover{text-decoration:underline}
+section{margin-top:2.1rem;scroll-margin-top:1.3rem}
+.sec-title{font-weight:700;letter-spacing:.015em}
+.sec-tag{font-family:var(--sans);font-size:.78rem}
+.sec-head{margin-bottom:.9rem}
+.item{margin-bottom:.75rem;padding:.95rem 1.1rem;scroll-margin-top:1.2rem}
+.item-title{font-weight:600;font-size:1.04rem;line-height:1.55}
+.item-note{margin-top:.35rem;font-size:.92rem;line-height:1.8}
+.badges{margin-top:.65rem}
+.b{font-family:var(--sans);font-size:.75rem;padding:.1rem .45rem}
+.b-src{color:var(--text-muted)}
+.coverage,footer{font-family:var(--sans);font-size:.83rem;line-height:1.8}
+.coverage a{display:inline-block;margin-right:1rem}
+footer{margin-top:2.6rem;line-height:1.9}
+footer p{margin-bottom:.6rem}
+@supports(text-wrap:balance){.lede a,.item-title{text-wrap:balance}.item-note{text-wrap:pretty}}
+.item .badges::after{content:"↗";margin-left:auto;align-self:center;font-size:.85rem;line-height:1;color:var(--gold)}
+a:focus-visible{outline:2px solid var(--gold-light);outline-offset:4px}
+@media(max-width:600px){nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.42rem .45rem}
+nav a{font-size:.85rem}.sec-tag{padding-left:0}.item{padding:.85rem .92rem}.sec-title{font-size:1.26rem}
+.item-title{font-size:1rem}.item-note{font-size:.91rem}.lede{padding-left:.8rem}.lede a{font-size:1.06rem}.eyebrow{letter-spacing:.22em}}
+</style>
+</head><body><main class="wrap" id="top">
+<header><div class="eyebrow">Daily AI Digest · 每日速览</div><h1>今日 AI 速览</h1>
+<div class="sub">2026-12-18　周五　·　六板块等权　·　共 18 条</div>
+<p class="lede"><a href="#copilot">Copilot 用量下降，团队真的用得少了吗？ ↓</a>同一次代码修改，过去在报表里记了两笔。GitHub 已改正计数方式，但没有重算历史数据。比较本月和上月之前，先看报表跨没跨过 12 月 11 日。</p>
+<nav aria-label="跳至板块"><a href="#s1">海外 AI</a><a href="#s2">中国 AI</a><a href="#s3">GitHub</a><a href="#s4">峰会访谈</a><a href="#s5">安全监管</a><a href="#s6">商业战略</a></nav></header>
+<section id="s1" aria-label="海外 AI">
+<div class="sec-head"><span class="sec-num">01</span><h2 class="sec-title">海外 AI</h2><span class="sec-tag">用量统计 / 口述改稿 / 实时协作</span></div>
+<a class="item" id="copilot" data-source-key="copilot" href="https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/" target="_blank" rel="noopener noreferrer">
+<div class="item-title">GitHub 修正 Copilot 重复计数，旧报表不回算</div>
+<div class="item-note">9 月中旬起，VS Code 把智能体的同一次编辑上报了两遍，部分编辑还被当成了用户提问。自 12 月 11 日的报表起，每次编辑只计一次。跨过这一天的 28 天报表混用了两种口径，不能直接拿来判断使用趋势。</div>
+<div class="badges"><span class="b b-src">12/18 08:58</span><span class="b b-src">GitHub · 更新日志</span><span class="b b-cn">不影响计费</span></div></a>
+<a class="item" id="voice" data-source-key="voice" href="https://claude.com/resources/articles/talk-instead-of-type" target="_blank" rel="noopener noreferrer">
+<div class="item-title">Claude 桌面端能在邮件里听写，也能按口述修改选中的文字</div>
+<div class="item-note">开启 Quick Write 后，在输入框按住快捷键说话，文字就会落在光标处。它不保存录音，但会保留文字请求和整理后的听写稿。测试版暂未向 Team 和 Enterprise 套餐开放。</div>
+<div class="badges"><span class="b b-src">12/17</span><span class="b b-src">Anthropic · 产品公告</span><span class="b b-cn">测试版</span></div></a>
+<a class="item" id="ink" data-source-key="ink" href="https://thinkingmachines.ai/news/inkling-interaction/" target="_blank" rel="noopener noreferrer">
+<div class="item-title">Inkling 可以边聊边做表格，预览版的成果只能留在本次会话里</div>
+<div class="item-note">模型能把制表等任务交给后台处理，用户同时可以继续补充要求。网页体验暂限美国年满 18 岁且验证过付款方式的用户，生成的表格、页面等不能下载或导出。</div>
+<div class="badges"><span class="b b-src">12/17</span><span class="b b-src">Thinking Machines Lab</span><span class="b b-cn">限量预览</span></div></a>
+</section>
+<section id="s2" aria-label="中国 AI">
+<div class="sec-head"><span class="sec-num">02</span><h2 class="sec-title">中国 AI</h2><span class="sec-tag">图像编辑 / 智能体调试 / 编程工具</span></div>
+<a class="item" id="hynews" data-source-key="hynews" href="https://www.cls.cn/detail/2565434" target="_blank" rel="noopener noreferrer">
+<div class="item-title">腾讯混元 Hy Image 3.5 支持成组出图，也能单独生成透明背景素材</div>
+<div class="item-note">给同一款商品做多张海报时，可以一次上传最多 5 张参考图，在前一版基础上继续修改。腾讯称模型能保留前几轮的修改结果，最高输出 2K，已接入元宝和 WorkBuddy。</div>
+<div class="badges"><span class="b b-src">12/17 23:16 报道</span><span class="b b-src">科创板日报 · 李佳怡</span><span class="b b-cn">正式版</span></div></a>
+<a class="item" id="seed" data-source-key="seed" href="https://console.volcengine.com/ark/region%3Acn-beijing/docs/quick-start-console" target="_blank" rel="noopener noreferrer">
+<div class="item-title">火山方舟展示如何回放智能体任务，查清哪一步出了错</div>
+<div class="item-note">调试时，控制台按时间列出工具调用、代码执行和失败重试。任务结束后，可以对照交付文件、耗时和用量复查。每次修改配置都会生成新版本，方便比较和回滚。</div>
+<div class="badges"><span class="b b-src">12/17 17:28 文档更新</span><span class="b b-src">火山方舟 · 控制台指南</span><span class="b b-cn">接入指南</span></div></a>
+<a class="item" id="q306" data-source-key="q306" href="https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6" target="_blank" rel="noopener noreferrer">
+<div class="item-title">Qwen Code 把会话动态和任务状态分开显示</div>
+<div class="item-note">v0.30.6 可以按工作区和上级会话归拢子会话，批量追问或停止前需确认。想查哪个时段用量最高，还可以在单日视图中切换查看每小时的请求数和词元消耗。</div>
+<div class="badges"><span class="b b-src">12/18 01:30</span><span class="b b-src">QwenLM · 版本说明</span><span class="b b-cn">v0.30.6</span></div></a>
+</section>
+<section id="s3" aria-label="GitHub Trending">
+<div class="sec-head"><span class="sec-num">03</span><h2 class="sec-title">GitHub Trending</h2><span class="sec-tag">日榜 / 周榜 · 按区间新增星数标注</span></div>
+<p class="coverage">12 月 18 日 09:41（北京时间）抓取 GitHub 综合榜。名次按原榜顺序，星数指当日或本周新增，非累计星数。上榜不代表项目刚发布。</p>
+<a class="item" id="pocock" data-source-key="pocock" href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">
+<div class="item-title">mattpocock/skills：先让编程助手反问，再动手写代码</div>
+<div class="item-note">需求只有一句话时，可以让助手逐项追问，找出双方理解不同的地方。需求明确后，再按需选用测试驱动开发、排查故障等技能，无须整套照搬。</div>
+<div class="badges"><span class="b b-src">12/18 · 日榜第 2 名</span><span class="b b-src">GitHub · 项目说明</span><span class="b b-star">Shell · 日增 1,347 星</span></div></a>
+<a class="item" id="gemskill" data-source-key="gemskill" href="https://github.com/google-gemini/gemini-skills" target="_blank" rel="noopener noreferrer">
+<div class="item-title">google-gemini/gemini-skills：给编程助手补上新版接口的用法</div>
+<div class="item-note">模型训练完成后，开发接口还会变。这个仓库把函数调用、结构化输出和实时音视频等场景拆开，写双向语音应用时，可以单独引入 Gemini Live 的说明。</div>
+<div class="badges"><span class="b b-src">12/18 · 日榜第 4 名</span><span class="b b-src">GitHub · 项目说明</span><span class="b b-star">Python · 日增 265 星</span></div></a>
+<a class="item" id="hindsight" data-source-key="hindsight" href="https://github.com/hindsightai/hindsight" target="_blank" rel="noopener noreferrer">
+<div class="item-title">hindsightai/hindsight：问助手“六月发生过什么”，它怎么查？</div>
+<div class="item-note">写入记忆时，系统提取人物、事件、时间和关系。查询时，它并行查找语义相近的内容、关键词、关联实体和时间范围，再把结果合并排序。</div>
+<div class="badges"><span class="b b-src">12/18 · 周榜第 13 名</span><span class="b b-src">GitHub · 项目说明</span><span class="b b-star">Python · 周增 6,103 星</span></div></a>
+<p class="coverage"><a data-source-key="daily" href="https://github.com/trending?since=daily" target="_blank" rel="noopener noreferrer">GitHub 日榜 ↗</a><a data-source-key="weekly" href="https://github.com/trending?since=weekly" target="_blank" rel="noopener noreferrer">GitHub 周榜 ↗</a></p>
+</section>
+<section id="s4" aria-label="峰会访谈">
+<div class="sec-head"><span class="sec-num">04</span><h2 class="sec-title">峰会访谈</h2><span class="sec-tag">LangChain / 亚马逊 / Google Research</span></div>
+<a class="item" id="langchain" data-source-key="langchain" href="https://latent.space/p/langchain-agents/" target="_blank" rel="noopener noreferrer">
+<div class="item-title">LangChain 创始人谈分工：人在键盘前和离开后，助手该一样吗？</div>
+<div class="item-note">35:42 起，Harrison Chase 提出一个设想：有人随时补充背景时，通用助手能灵活换工具；每天在后台反复跑的任务，则更适合专用助手，因为它得自己找回上次用过的信息。</div>
+<div class="badges"><span class="b b-src">12/17 22:07 上线</span><span class="b b-src">Latent Space · 节目与字幕</span></div></a>
+<a class="item" id="jassy" data-source-key="jassy" href="https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/" target="_blank" rel="noopener noreferrer">
+<div class="item-title">谁来替你下单？亚马逊 CEO 和主持人举了不同的例子</div>
+<div class="item-note">Andy Jassy 认为，复购同款高尔夫球时，商家的助手已经知道订单和收货地址。主持人更想让自己的助手跨店配齐一套零件。Jassy 表示正在谈合作，关键是购物体验和双方如何分配收益。</div>
+<div class="badges"><span class="b b-src">12/17 19:00 刊出</span><span class="b b-src">Stratechery · Ben Thompson</span></div></a>
+<a class="item" id="signal" data-source-key="signal" href="https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/" target="_blank" rel="noopener noreferrer">
+<div class="item-title">怎么少等几个红灯？Google 工程师解释“绿波”如何形成</div>
+<div class="item-note">Shai Ferster 介绍，Green Light 用谷歌地图汇总并匿名化的行车数据估算车流，建议相邻路口把放行时间错开，让车辆连续遇到绿灯。城市交通工程师决定是否采纳，无须另装传感器。</div>
+<div class="badges"><span class="b b-src">12/18 01:00 刊出</span><span class="b b-src">Google Research · 工程师访谈</span></div></a>
+</section>
+<section id="s5" aria-label="AI安全伦理监管">
+<div class="sec-head"><span class="sec-num">05</span><h2 class="sec-title">AI 安全、伦理与监管</h2><span class="sec-tag">数据留存 / 内容溯源 / 访问限制</span></div>
+<a class="item" id="zdr" data-source-key="zdr" href="https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards" target="_blank" rel="noopener noreferrer">
+<div class="item-title">Claude 的“零留存”方案里，谁保管输入和输出？</div>
+<div class="item-note">新公测方案允许符合条件的应用商把这项保障提供给同样符合条件的客户。输入和输出交由应用商或客户保存，Anthropic 和云服务商不再留副本。自动监测仍会分析多次请求，存储方负责复核风险。</div>
+<div class="badges"><span class="b b-src">12/17</span><span class="b b-src">Anthropic · 安全政策</span><span class="b b-cn">公开测试</span></div></a>
+<a class="item" id="election" data-source-key="election" href="https://openai.com/index/global-post-election-report/" target="_blank" rel="noopener noreferrer">
+<div class="item-title">选举图片被截屏转发后，还能查出是不是 AI 生成的吗？</div>
+<div class="item-note">OpenAI 在年度复盘中介绍，除了附在文件里的来源信息，还在图像和音频中嵌入 SynthID 水印。图片经过截图或压缩后，水印仍有可能保留；识别出制作工具，并不能证明画面里的事情真的发生过。</div>
+<div class="badges"><span class="b b-src">12/18 01:00</span><span class="b b-src">OpenAI · 选后报告</span></div></a>
+<a class="item" id="titan" data-source-key="titan" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" target="_blank" rel="noopener noreferrer">
+<div class="item-title">Google 把网络防御模型 Gemini Titanium 放进单独的审批通道</div>
+<div class="item-note">新增的 Fairwind Beacon 要求额外审查，仅向获批的关键基础设施运营方、盟国政府及获授权的安全测试和研究机构开放。通过普通企业防御服务的审核，并不等于拿到这款模型的使用权。</div>
+<div class="badges"><span class="b b-src">12/17 00:00</span><span class="b b-src">Google DeepMind · 官方公告</span><span class="b b-cn">受限开放</span></div></a>
+</section>
+<section id="s6" aria-label="科技商业战略">
+<div class="sec-head"><span class="sec-num">06</span><h2 class="sec-title">科技商业与战略</h2><span class="sec-tag">服务收入 / 流程改造 / 光网络</span></div>
+<a class="item" id="alibiz" data-source-key="alibiz" href="https://www.cls.cn/detail/2564735" target="_blank" rel="noopener noreferrer">
+<div class="item-title">阿里 AI 模型与应用服务年化经常性收入突破 300 亿元</div>
+<div class="item-note">据《科创板日报》报道，视频模型 HappyWan 上线后，阿里提前约三个月达到原定于 2027 年 3 月底完成的目标。这个数字按当前经常性收入折算一年，不是本财年已经入账的收入。</div>
+<div class="badges"><span class="b b-src">12/17 14:15 报道</span><span class="b b-src">科创板日报 · 黄心怡</span></div></a>
+<a class="item" id="ted" data-source-key="ted" href="https://openai.com/business/customer-stories/perfectted/" target="_blank" rel="noopener noreferrer">
+<div class="item-title">抹茶品牌把试饮申请处理快了，仓库却成了下一道难题</div>
+<div class="item-note">PerfectTed 先让助手根据表单建议赞助哪些活动、发什么和发多少，由员工拍板。团队随后把获批申请接到仓储和物流系统，省掉重复录入。公司估计，整套流程为活动团队节省约 600 小时。</div>
+<div class="badges"><span class="b b-src">12/17 案例发布</span><span class="b b-src">OpenAI × PerfectTed</span><span class="b b-src">客户自报</span></div></a>
+<a class="item" id="ovcs" data-source-key="ovcs" href="https://www.prnewswire.com/apac/news-releases/genopsys-technologies-announces-commercial-delivery-of-the-worlds-first-800g-dynamic-optical-switching-system-for-ai-networking-302970270.html" target="_blank" rel="noopener noreferrer">
+<div class="item-title">GeNopsys 宣布首次商业交付 800G 动态光交换系统</div>
+<div class="item-note">这套设备可以随计算任务的变化调整数据中心内外的光连接。公司此前在日本做了三次客户现场试验，并销售过多套 400G 系统。本次公告未披露 800G 订单金额或批量采购规模。</div>
+<div class="badges"><span class="b b-src">12/17 13:56</span><span class="b b-src">GeNopsys · 企业新闻稿</span></div></a>
+</section>
+<footer>
+<p>选编范围　北京时间 2026 年 12 月 18 日上午，回看近 24–48 小时。时分均为北京时间，仅列日期时沿用原文当地日期。访谈按刊出或上线时间，文档按更新时间，案例按发表时间收录。</p>
+<p>来源与限制　点击各条查看原文。中国 AI 仅覆盖能核验的公开资料。访谈据文字稿、节目说明及字幕整理，未逐字核听。厂商与客户自报数据未独立复测；上榜项目未安装。榜单会随时间变化。</p>
+<p class="disc">仅供学习与信息参考，不构成投资或法律建议。</p>
+<a href="./index.html">← 查看历史日报</a>　　<a href="#top">返回顶部 ↑</a>
+</footer></main></body></html>
