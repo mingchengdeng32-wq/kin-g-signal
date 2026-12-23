@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>每日 AI 速览 · 2026-12-23</title>
+<style>
+:root{
+  --bg:#07080F; --surface:rgba(255,255,255,.042); --surface-hover:rgba(255,255,255,.075);
+  --border:rgba(201,163,71,.18); --border-subtle:rgba(255,255,255,.07);
+  --gold:#C9A347; --gold-light:#E8C76A; --gold-dim:rgba(201,163,71,.25);
+  --bull:#15B77D; --bear:#E04455; --ice:#4A9EDB; --amber:#F5A623;
+  --text:#E2D9CC; --text-muted:rgba(226,217,204,.55); --text-dim:rgba(226,217,204,.35);
+  --serif:'Noto Serif SC',serif; --sans:'Noto Sans SC',sans-serif; --mono:'JetBrains Mono',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.6;
+  background-image:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(201,163,71,.08),transparent);}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(2rem,5vw,4.5rem) clamp(1.1rem,4vw,2rem) 5rem;}
+header{border-bottom:1px solid var(--border);padding-bottom:1.6rem;margin-bottom:2.4rem;}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.32em;color:var(--gold);text-transform:uppercase;}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2rem,6vw,3.1rem);line-height:1.1;margin:.5rem 0 .7rem;
+  background:linear-gradient(180deg,var(--gold-light),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.sub{color:var(--text-muted);font-size:.92rem;font-family:var(--mono);}
+section{margin-top:2.6rem;}
+.sec-head{display:flex;align-items:baseline;gap:.7rem;margin-bottom:1.1rem;}
+.sec-num{font-family:var(--mono);font-size:.8rem;color:var(--gold-dim);border:1px solid var(--gold-dim);
+  border-radius:4px;padding:.1rem .45rem;color:var(--gold);}
+.sec-title{font-family:var(--serif);font-weight:500;font-size:1.35rem;color:var(--gold-light);}
+.sec-tag{margin-left:auto;font-family:var(--mono);font-size:.68rem;color:var(--text-dim);}
+.item{display:block;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--border-subtle);
+  border-left:2px solid var(--gold-dim);border-radius:8px;padding:.85rem 1.05rem;margin-bottom:.6rem;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease;}
+.item:hover{background:var(--surface-hover);border-left-color:var(--gold);transform:translateX(3px);}
+.item-title{font-weight:500;font-size:1.02rem;color:var(--text);}
+.item-title .cn{color:var(--gold-light);}
+.item-note{color:var(--text-muted);font-size:.86rem;margin-top:.25rem;}
+.badges{margin-top:.45rem;display:flex;gap:.4rem;flex-wrap:wrap;}
+.b{font-family:var(--mono);font-size:.66rem;padding:.08rem .4rem;border-radius:4px;letter-spacing:.03em;}
+.b-src{background:rgba(255,255,255,.05);color:var(--text-dim);}
+.b-hot{background:var(--bear-dim,rgba(224,68,85,.15));color:var(--bear);}
+.b-cn{background:rgba(224,68,85,.13);color:#ff7a88;}
+.b-star{background:rgba(201,163,71,.14);color:var(--gold-light);}
+footer{margin-top:3.5rem;padding-top:1.4rem;border-top:1px solid var(--border-subtle);
+  color:var(--text-dim);font-size:.78rem;font-family:var(--mono);line-height:1.8;}
+footer a{color:var(--text-muted);}
+.disc{color:var(--amber);}
+.coverage{color:var(--text-muted);font-size:.82rem;margin:.65rem 0 1rem;}
+.coverage a{color:var(--gold-light)}
+
+.item,.coverage{overflow-wrap:anywhere}
+@media(max-width:600px){.sec-head{flex-wrap:wrap;gap:.4rem .65rem}.sec-tag{width:100%;margin-left:0;padding-left:2.6rem}.item:hover{transform:none}}
+
+footer,.sub,.b{overflow-wrap:anywhere;max-width:100%}.badges{min-width:0}
+
+.b-src,footer,.sub{color:rgba(226,217,204,.72)}.item-note,.coverage{color:rgba(226,217,204,.78)}.coverage a+a{margin-left:1.3em}.item:target{border-color:var(--gold)}
+</style>
+<style>body{font-family:var(--sans),"Microsoft YaHei",sans-serif}.sec-title,h1{font-family:var(--serif),"SimSun",serif}a.item{overflow-wrap:anywhere}.sec-head{min-width:0}</style><style>:root{--serif:"SimSun",serif;--sans:"Microsoft YaHei",sans-serif;--mono:Consolas,monospace}</style>
+<style>
+:root{--text-muted:#b6b0a7;--text-dim:#9e9993;--sans:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;--serif:"Songti SC","Noto Serif CJK SC",SimSun,serif}
+body{font-size:16px;line-height:1.65}
+.wrap{padding-top:clamp(2rem,5vw,3.4rem)}
+header{margin-bottom:0;padding-bottom:1.25rem}
+h1{margin:.65rem 0 .9rem}
+.sub{font-family:var(--sans);font-size:.9rem}
+.lede{margin:1.4rem 0 1.15rem;padding:.15rem 0 .15rem 1rem;border-left:2px solid var(--gold);font-size:.94rem;color:var(--text-muted)}
+.lede a{display:block;font-size:1.16rem;font-weight:600;color:var(--gold-light);text-decoration:none;margin-bottom:.28rem}
+nav{display:flex;flex-wrap:wrap;gap:.55rem 1.3rem}
+nav a,footer a,.coverage a{color:var(--gold-light);text-underline-offset:.24em}
+nav a{text-decoration:none;font-size:.88rem}
+nav a:hover,.lede a:hover{text-decoration:underline}
+section{margin-top:2.1rem;scroll-margin-top:1.3rem}
+.sec-title{font-weight:700;letter-spacing:.015em}
+.sec-tag{font-family:var(--sans);font-size:.78rem}
+.sec-head{margin-bottom:.9rem}
+.item{margin-bottom:.75rem;padding:.95rem 1.1rem;scroll-margin-top:1.2rem}
+.item-title{font-weight:600;font-size:1.04rem;line-height:1.55}
+.item-note{margin-top:.35rem;font-size:.92rem;line-height:1.8}
+.badges{margin-top:.65rem}
+.b{font-family:var(--sans);font-size:.75rem;padding:.1rem .45rem}
+.b-src{color:var(--text-muted)}
+.coverage,footer{font-family:var(--sans);font-size:.83rem;line-height:1.8}
+.coverage a{display:inline-block;margin-right:1rem}
+footer{margin-top:2.6rem;line-height:1.9}
+footer p{margin-bottom:.6rem}
+@supports(text-wrap:balance){.lede a,.item-title{text-wrap:balance}.item-note{text-wrap:pretty}}
+.item .badges::after{content:"↗";margin-left:auto;align-self:center;font-size:.85rem;line-height:1;color:var(--gold)}
+a:focus-visible{outline:2px solid var(--gold-light);outline-offset:4px}
+@media(max-width:600px){nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.42rem .45rem}
+nav a{font-size:.85rem}.sec-tag{padding-left:0}.item{padding:.85rem .92rem}.sec-title{font-size:1.26rem}
+.item-title{font-size:1rem}.item-note{font-size:.91rem}.lede{padding-left:.8rem}.lede a{font-size:1.06rem}.eyebrow{letter-spacing:.22em}}
+</style>
+</head><body><main class="wrap" id="top">
+<header><div class="eyebrow">Daily AI Digest · 每日速览</div><h1>今日 AI 速览</h1>
+<div class="sub">2026-12-23　周三　·　六板块等权　·　共 18 条</div>
+<p class="lede"><a href="#guard">近 99% 的操作直接通过，能说明 AI 安全吗？ ↓</a>谷歌在助手执行操作前加了一道检查。近 99% 的动作没被打断，这个数字回答了工作会不会被耽搁。要知道恶意指令有没有被挡住，得看另一组对照测试。</p>
+<nav aria-label="跳至板块"><a href="#s1">海外 AI</a><a href="#s2">中国 AI</a><a href="#s3">GitHub</a><a href="#s4">峰会访谈</a><a href="#s5">安全监管</a><a href="#s6">商业战略</a></nav></header>
+<section aria-label="海外 AI" id="s1">
+<div class="sec-head"><span class="sec-num">01</span><h2 class="sec-title">海外 AI</h2><span class="sec-tag">车载助手 / 金融办公 / 移动编程</span></div>
+<a class="item" data-source-key="gm" href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/" id="gm" rel="noopener noreferrer" target="_blank">
+<div class="item-title">通用把 Gemini 接进安吉星，车开进信号盲区还能对话</div>
+<div class="item-note">首款搭载新助手的车型将是 2027 款凯迪拉克 LYRIQ。司机能用语音调空调、找目的地。谷歌称混合架构可让对话在断网时继续，没说所有功能都能离线使用。</div>
+<div class="badges"><span class="b b-src">12/23 00:00 发布</span><span class="b b-src">Google Cloud</span></div></a>
+<a class="item" data-source-key="fin" href="https://openai.com/index/chatgpt-financial-services-updates/" id="fin" rel="noopener noreferrer" target="_blank">
+<div class="item-title">银行家收到两版贷款条款，转发邮件就能对照差异</div>
+<div class="item-note">OpenAI 更新金融版 ChatGPT，可在回信里并排列出利率、费用等变化。分析师也能在 Excel 里接着此前的对话，试算收入增速放缓会怎样影响估值。</div>
+<div class="badges"><span class="b b-src">12/23 03:00 发布</span><span class="b b-src">OpenAI</span></div></a>
+<a class="item" data-source-key="devin" href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/" id="devin" rel="noopener noreferrer" target="_blank">
+<div class="item-title">Devin 登陆 iPhone 和 iPad，代码合并前可在手机上审阅</div>
+<div class="item-note">开发者能从手机发起编程任务，等 Devin 需要人做决定时再看通知，检查改动并合并代码。iOS 版结束候补测试，安卓版仍在公开测试。</div>
+<div class="badges"><span class="b b-src">12/23 00:41 报道</span><span class="b b-src">TechCrunch</span></div></a>
+</section>
+<section aria-label="中国 AI" id="s2">
+<div class="sec-head"><span class="sec-num">02</span><h2 class="sec-title">中国 AI</h2><span class="sec-tag">轻量模型 / 三维场景 / 服务机器人</span></div>
+<a class="item" data-source-key="km" href="https://www.kimi.com/en/blog/kimi-k3-2-flash" id="km" rel="noopener noreferrer" target="_blank">
+<div class="item-title">月之暗面推出 Kimi K3.2 Flash，复杂任务仍是 Pro 更强</div>
+<div class="item-note">首款 Flash 模型能同时处理长文本、图片和视频，上下文窗口为 100 万个词元。团队称 K3.1 Pro 处理复杂任务仍更强，接口和模型权重计划在未来几周开放。</div>
+<div class="badges"><span class="b b-src">12/22 发布</span><span class="b b-cn">Kimi 技术博客</span></div></a>
+<a class="item" data-source-key="hyp" href="https://arxiv.org/abs/2612.34622" id="hyp" rel="noopener noreferrer" target="_blank">
+<div class="item-title">腾讯混元 Hy World 3：生成场景后，还能单独改物件</div>
+<div class="item-note">团队把任务分成三步：先生成全景和不同角度的画面，再还原三维空间，最后让编程助手拆分场景、加入可编辑的物体。这样就能在原场景上继续布置。</div>
+<div class="badges"><span class="b b-src">12/21 20:07 提交</span><span class="b b-cn">HyWorld 团队 · arXiv</span></div></a>
+<a class="item" data-source-key="bot" href="https://www.ithome.com/1/045/802.htm" id="bot" rel="noopener noreferrer" target="_blank">
+<div class="item-title">自变量发布双臂机器人“椰仔”，客人中途改口怎么办？</div>
+<div class="item-note">据自变量介绍，机器人先拆分服务任务，再逐步判断动作是否成功。物品被挪走、抓取落空或客人改了要求时，它能重新安排动作，必要时交给工作人员接管。</div>
+<div class="badges"><span class="b b-src">12/22 16:47 报道</span><span class="b b-cn">IT之家</span></div></a>
+</section>
+<section aria-label="GitHub Trending" id="s3">
+<div class="sec-head"><span class="sec-num">03</span><h2 class="sec-title">GitHub Trending</h2><span class="sec-tag">两项日榜 / 一项周榜</span></div>
+<p class="coverage">北京时间 12 月 23 日 09:43 采集。名次按 GitHub 原榜顺序，星数为对应周期内新增。<br/><a href="https://github.com/trending?since=daily">查看日榜 ↗</a><a href="https://github.com/trending?since=weekly">查看周榜 ↗</a></p>
+<a class="item" data-source-key="noc" href="https://github.com/NVIDIA/NOCA" id="noc" rel="noopener noreferrer" target="_blank">
+<div class="item-title">NVIDIA/NOCA｜回看桌面助手点了什么，谁批准了操作</div>
+<div class="item-note">研究者能把同一件任务交给不同的规划和执行模型，在隔离的目标电脑上比较操作记录、审批和结果。项目把助手运行的沙箱与被操作的电脑分开。</div>
+<div class="badges"><span class="b b-src">日榜第 1 名</span><span class="b b-src">Python</span><span class="b b-star">日增 2,518 ★</span></div></a>
+<a class="item" data-source-key="fs" href="https://github.com/deepseek-ai/3FS" id="fs" rel="noopener noreferrer" target="_blank">
+<div class="item-title">deepseek-ai/3FS｜模型的推理缓存，可以不当普通文件读写</div>
+<div class="item-note">这个分布式文件系统让多台机器共享高速存储。项目说明特意区分了分支：vnext 新增专用客户端，可直接按数据块访问推理时保存的键值缓存。</div>
+<div class="badges"><span class="b b-src">日榜第 3 名</span><span class="b b-src">C++</span><span class="b b-star">日增 568 ★</span></div></a>
+<a class="item" data-source-key="plug" href="https://github.com/openai/plugins" id="plug" rel="noopener noreferrer" target="_blank">
+<div class="item-title">openai/plugins｜拆开一个 Codex 插件，看它怎么连接业务工具</div>
+<div class="item-note">每个示例都有一份清单，按需搭配技能、命令和工具连接配置。比如 Figma 示例就把设计规范和画布操作放在一起，方便开发者照着组织自己的插件。</div>
+<div class="badges"><span class="b b-src">周榜第 2 名</span><span class="b b-src">JavaScript</span><span class="b b-star">周增 3,920 ★</span></div></a>
+</section>
+<section aria-label="峰会访谈" id="s4">
+<div class="sec-head"><span class="sec-num">04</span><h2 class="sec-title">峰会访谈</h2><span class="sec-tag">模型训练 / 算力生意 / 使用成本</span></div>
+<a class="item" data-source-key="post" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/" id="post" rel="noopener noreferrer" target="_blank">
+<div class="item-title">Gemini 后训练负责人：先用小模型试错，大模型不必等</div>
+<div class="item-note">Melvin Johnson 说，团队在 Flash 3.5 到 3.8 上快速验证编程训练数据和评测方法，同时训练新底座。等底座就绪，再把小模型试出的改进用上去。</div>
+<div class="badges"><span class="b b-src">12/23 03:20 专访</span><span class="b b-src">Google DeepMind</span></div></a>
+<a class="item" data-source-key="hu" href="https://podcasts.apple.com/us/podcast/a-conversation-with-jensen-huang-rebuilding/id1668002688?i=1000808847691" id="hu" rel="noopener noreferrer" target="_blank">
+<div class="item-title">黄仁勋谈英伟达的下一步：卖出芯片之后，谁持有算力？</div>
+<div class="item-note">在 No Priors 访谈中，黄仁勋谈到让英伟达在供应链各环节保留计算基础设施所有权的设想。若客户持续为使用算力付费，一次性销售就有机会变成经常性收入。</div>
+<div class="badges"><span class="b b-src">12/22 19:00 播出</span><span class="b b-src">No Priors</span></div></a>
+<a class="item" data-source-key="less" href="https://podcasts.apple.com/us/podcast/ai-lessons-of-2026-from-uber-ibm-and-more/id1227971746?i=1000808835345" id="less" rel="noopener noreferrer" target="_blank">
+<div class="item-title">IBM 掌门人打了个比方：每趟送货都要开重卡吗？</div>
+<div class="item-note">Masters of Scale 年终回顾重访 Uber 运营负责人谈 AI 开销的片段，再对照 IBM 首席执行官的重卡比喻。两段访谈放在一起，值得追问：哪些日常任务用小模型就够了？</div>
+<div class="badges"><span class="b b-src">12/22 18:00 节目回顾</span><span class="b b-src">Masters of Scale</span></div></a>
+</section>
+<section aria-label="AI安全伦理监管" id="s5">
+<div class="sec-head"><span class="sec-num">05</span><h2 class="sec-title">AI安全伦理监管</h2><span class="sec-tag">操作前检查 / 实验审批 / 事后复查</span></div>
+<a class="item" data-source-key="guard" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/" id="guard" rel="noopener noreferrer" target="_blank">
+<div class="item-title">谷歌给 AI 操作加一道检查，近 99% 的动作无需打断</div>
+<div class="item-note">近 99% 说的是谷歌内部工作流中直接通过的动作占比。防护效果另测：在 Gray Swan 针对 Gemini 3.8 Flash 的测试中，加上这道检查后，成功的提示注入攻击降至原来的约三分之一。</div>
+<div class="badges"><span class="b b-src">12/22 22:30 发布</span><span class="b b-src">Google DeepMind</span></div></a>
+<a class="item" data-source-key="case" href="https://openai.com/index/openai-safety-cases-update/" id="case" rel="noopener noreferrer" target="_blank">
+<div class="item-title">OpenAI 将安全审查接入研究系统，任务启动前自动核对批文</div>
+<div class="item-note">所有涉及模型推理的研究任务，启动前都要有获批的安全论证。已有论证覆盖的实验能直接沿用；新增工具或改动超出原范围时，研究人员要申请修订或重新送审。</div>
+<div class="badges"><span class="b b-src">12/22 20:00 发布</span><span class="b b-src">OpenAI</span></div></a>
+<a class="item" data-source-key="metc" href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" id="metc" rel="noopener noreferrer" target="_blank">
+<div class="item-title">METR 评估 Anthropic：事后查日志，可能漏掉哪些行为？</div>
+<div class="item-note">研究人员区分了执行前拦截和事后复查。评估期间，后者可能漏掉精心安排的脱离监控行为。团队没有验证智能体能否独立走完全程，也没有据此认定存在恶意。</div>
+<div class="badges"><span class="b b-src">12/22 报告</span><span class="b b-src">METR 独立评估</span></div></a>
+</section>
+<section aria-label="科技商业战略" id="s6">
+<div class="sec-head"><span class="sec-num">06</span><h2 class="sec-title">科技商业战略</h2><span class="sec-tag">订阅定价 / 自动驾驶 / 电池供应链</span></div>
+<a class="item" data-source-key="fr" href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/" id="fr" rel="noopener noreferrer" target="_blank">
+<div class="item-title">Friend 从陪聊转向代办，挂坠加服务开价每月 999 美元</div>
+<div class="item-note">新服务允许助手浏览网页、代用户购物。网页版每月保留 50 条免费消息，付费方案为每月 199 美元。两档报价相差 800 美元，用户是否愿意为随身设备多付这笔钱仍待观察。</div>
+<div class="badges"><span class="b b-src">12/23 05:13 报道</span><span class="b b-src">TechCrunch</span></div></a>
+<a class="item" data-source-key="ride" href="https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/" id="ride" rel="noopener noreferrer" target="_blank">
+<div class="item-title">Uber 和文远知行把合作扩至伦敦，先测绘再试车</div>
+<div class="item-note">文远知行计划在未来几周把 GXR 自动驾驶汽车带到伦敦，开展道路测绘和测试。Uber 在当地还有其他自动驾驶合作方，这次公布的不是载客运营日期。</div>
+<div class="badges"><span class="b b-src">12/23 01:21 报道</span><span class="b b-src">TechCrunch</span></div></a>
+<a class="item" data-source-key="bat" href="https://www.ithome.com/1/046/035.htm" id="bat" rel="noopener noreferrer" target="_blank">
+<div class="item-title">蔚来与宁德时代签约，把电芯设计和整车验证连起来</div>
+<div class="item-note">双方将围绕大圆柱电池共同开发、验证并推进量产供货，合作还包括换电标准和延长电池寿命。签约明确了研发分工方向，尚不能据此推算装车规模。</div>
+<div class="badges"><span class="b b-src">12/23 08:47 报道</span><span class="b b-src">IT之家</span></div></a>
+</section>
+<footer>
+<p>选编范围　截至北京时间 2026 年 12 月 23 日 09:43，回看 48 小时。时分已换算为北京时间，仅标日期的沿用原文日期。访谈与回顾按节目发布日收录，榜单按采集时点统计。</p>
+<p>来源与限制　点击标题查看原文。中国 AI 仅选取可核实的公开信息，未覆盖所有团队。企业数据与测试结果未经独立复测，GitHub 项目未安装，实时榜单会变化。</p>
+<p class="disc">仅供学习与信息参考，不构成投资或法律建议。</p>
+<a href="./index.html">← 查看历史日报</a>　　<a href="#top">返回顶部 ↑</a>
+</footer></main></body></html>
