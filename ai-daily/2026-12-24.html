@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>每日 AI 速览 · 2026-12-24</title>
+<style>
+:root{
+  --bg:#07080F; --surface:rgba(255,255,255,.042); --surface-hover:rgba(255,255,255,.075);
+  --border:rgba(201,163,71,.18); --border-subtle:rgba(255,255,255,.07);
+  --gold:#C9A347; --gold-light:#E8C76A; --gold-dim:rgba(201,163,71,.25);
+  --bull:#15B77D; --bear:#E04455; --ice:#4A9EDB; --amber:#F5A623;
+  --text:#E2D9CC; --text-muted:rgba(226,217,204,.55); --text-dim:rgba(226,217,204,.35);
+  --serif:'Noto Serif SC',serif; --sans:'Noto Sans SC',sans-serif; --mono:'JetBrains Mono',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.6;
+  background-image:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(201,163,71,.08),transparent);}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(2rem,5vw,4.5rem) clamp(1.1rem,4vw,2rem) 5rem;}
+header{border-bottom:1px solid var(--border);padding-bottom:1.6rem;margin-bottom:2.4rem;}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.32em;color:var(--gold);text-transform:uppercase;}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2rem,6vw,3.1rem);line-height:1.1;margin:.5rem 0 .7rem;
+  background:linear-gradient(180deg,var(--gold-light),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.sub{color:var(--text-muted);font-size:.92rem;font-family:var(--mono);}
+section{margin-top:2.6rem;}
+.sec-head{display:flex;align-items:baseline;gap:.7rem;margin-bottom:1.1rem;}
+.sec-num{font-family:var(--mono);font-size:.8rem;color:var(--gold-dim);border:1px solid var(--gold-dim);
+  border-radius:4px;padding:.1rem .45rem;color:var(--gold);}
+.sec-title{font-family:var(--serif);font-weight:500;font-size:1.35rem;color:var(--gold-light);}
+.sec-tag{margin-left:auto;font-family:var(--mono);font-size:.68rem;color:var(--text-dim);}
+.item{display:block;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--border-subtle);
+  border-left:2px solid var(--gold-dim);border-radius:8px;padding:.85rem 1.05rem;margin-bottom:.6rem;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease;}
+.item:hover{background:var(--surface-hover);border-left-color:var(--gold);transform:translateX(3px);}
+.item-title{font-weight:500;font-size:1.02rem;color:var(--text);}
+.item-title .cn{color:var(--gold-light);}
+.item-note{color:var(--text-muted);font-size:.86rem;margin-top:.25rem;}
+.badges{margin-top:.45rem;display:flex;gap:.4rem;flex-wrap:wrap;}
+.b{font-family:var(--mono);font-size:.66rem;padding:.08rem .4rem;border-radius:4px;letter-spacing:.03em;}
+.b-src{background:rgba(255,255,255,.05);color:var(--text-dim);}
+.b-hot{background:var(--bear-dim,rgba(224,68,85,.15));color:var(--bear);}
+.b-cn{background:rgba(224,68,85,.13);color:#ff7a88;}
+.b-star{background:rgba(201,163,71,.14);color:var(--gold-light);}
+footer{margin-top:3.5rem;padding-top:1.4rem;border-top:1px solid var(--border-subtle);
+  color:var(--text-dim);font-size:.78rem;font-family:var(--mono);line-height:1.8;}
+footer a{color:var(--text-muted);}
+.disc{color:var(--amber);}
+.coverage{color:var(--text-muted);font-size:.82rem;margin:.65rem 0 1rem;}
+.coverage a{color:var(--gold-light)}
+
+.item,.coverage{overflow-wrap:anywhere}
+@media(max-width:600px){.sec-head{flex-wrap:wrap;gap:.4rem .65rem}.sec-tag{width:100%;margin-left:0;padding-left:2.6rem}.item:hover{transform:none}}
+
+footer,.sub,.b{overflow-wrap:anywhere;max-width:100%}.badges{min-width:0}
+
+.b-src,footer,.sub{color:rgba(226,217,204,.72)}.item-note,.coverage{color:rgba(226,217,204,.78)}.coverage a+a{margin-left:1.3em}.item:target{border-color:var(--gold)}
+</style>
+<style>body{font-family:var(--sans),"Microsoft YaHei",sans-serif}.sec-title,h1{font-family:var(--serif),"SimSun",serif}a.item{overflow-wrap:anywhere}.sec-head{min-width:0}</style><style>:root{--serif:"SimSun",serif;--sans:"Microsoft YaHei",sans-serif;--mono:Consolas,monospace}</style>
+<style>
+:root{--text-muted:#b6b0a7;--text-dim:#9e9993;--sans:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;--serif:"Songti SC","Noto Serif CJK SC",SimSun,serif}
+body{font-size:16px;line-height:1.65}
+.wrap{padding-top:clamp(2rem,5vw,3.4rem)}
+header{margin-bottom:0;padding-bottom:1.25rem}
+h1{margin:.65rem 0 .9rem}
+.sub{font-family:var(--sans);font-size:.9rem}
+.lede{margin:1.4rem 0 1.15rem;padding:.15rem 0 .15rem 1rem;border-left:2px solid var(--gold);font-size:.94rem;color:var(--text-muted)}
+.lede a{display:block;font-size:1.16rem;font-weight:600;color:var(--gold-light);text-decoration:none;margin-bottom:.28rem}
+nav{display:flex;flex-wrap:wrap;gap:.55rem 1.3rem}
+nav a,footer a,.coverage a{color:var(--gold-light);text-underline-offset:.24em}
+nav a{text-decoration:none;font-size:.88rem}
+nav a:hover,.lede a:hover{text-decoration:underline}
+section{margin-top:2.1rem;scroll-margin-top:1.3rem}
+.sec-title{font-weight:700;letter-spacing:.015em}
+.sec-tag{font-family:var(--sans);font-size:.78rem}
+.sec-head{margin-bottom:.9rem}
+.item{margin-bottom:.75rem;padding:.95rem 1.1rem;scroll-margin-top:1.2rem}
+.item-title{font-weight:600;font-size:1.04rem;line-height:1.55}
+.item-note{margin-top:.35rem;font-size:.92rem;line-height:1.8}
+.badges{margin-top:.65rem}
+.b{font-family:var(--sans);font-size:.75rem;padding:.1rem .45rem}
+.b-src{color:var(--text-muted)}
+.coverage,footer{font-family:var(--sans);font-size:.83rem;line-height:1.8}
+.coverage a{display:inline-block;margin-right:1rem}
+footer{margin-top:2.6rem;line-height:1.9}
+footer p{margin-bottom:.6rem}
+@supports(text-wrap:balance){.lede a,.item-title{text-wrap:balance}.item-note{text-wrap:pretty}}
+.item .badges::after{content:"↗";margin-left:auto;align-self:center;font-size:.85rem;line-height:1;color:var(--gold)}
+a:focus-visible{outline:2px solid var(--gold-light);outline-offset:4px}
+@media(max-width:600px){nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.42rem .45rem}
+nav a{font-size:.85rem}.sec-tag{padding-left:0}.item{padding:.85rem .92rem}.sec-title{font-size:1.26rem}
+.item-title{font-size:1rem}.item-note{font-size:.91rem}.lede{padding-left:.8rem}.lede a{font-size:1.06rem}.eyebrow{letter-spacing:.22em}}
+</style>
+<style>@media(max-width:600px){.lede .second{display:block}}</style></head><body><main class="wrap" id="top">
+<header><div class="eyebrow">Daily AI Digest · 每日速览</div><h1>今日 AI 速览</h1>
+<div class="sub">2026-12-24　周四　·　六板块等权　·　共 18 条</div>
+<p class="lede"><a href="#story-462">零件摆歪了，机器人怎么抓？<span class="second">没抓稳，谁决定重试？ ↓</span></a>宇树在汽配厂把这两个判断分开了：模型看画面，程序查夹爪读数。换一批零件时，工厂就不必把整套作业流程再示范一遍。</p>
+<nav aria-label="跳至板块"><a href="#s1">海外 AI</a><a href="#s2">中国 AI</a><a href="#s3">GitHub</a><a href="#s4">峰会访谈</a><a href="#s5">安全监管</a><a href="#s6">商业战略</a></nav></header>
+<section aria-label="海外 AI" id="s1">
+<div class="sec-head"><span class="sec-num">01</span><h2 class="sec-title">海外 AI</h2><span class="sec-tag">动画制作 / 数字水印 / 代码追溯</span></div>
+<a class="item" data-source-key="ada" href="https://openai.com/index/animating-worlds/" id="story-ada" rel="noopener noreferrer" target="_blank">
+<div class="item-title">动画里的笑容早了半拍，能单独调吗？</div>
+<div class="item-note">OpenAI 展示了 GPT-Ada 如何用代码和三维工具搭建场景。创作者能单独调整表情出现的时间、灯光或镜头，保留已经满意的部分。模型目前通过 Voyager 向部分机构提前开放。</div>
+<div class="badges"><span class="b b-src">12/23 08:00 发布</span><span class="b b-src">OpenAI</span></div></a>
+<a class="item" data-source-key="jp" href="https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/" id="story-jp" rel="noopener noreferrer" target="_blank">
+<div class="item-title">京都的古画动了起来，谷歌回顾日本创作者怎样用 Veo</div>
+<div class="item-note">京都福田美术馆用 Veo 给馆藏画作加上动态效果，东京广播公司则在《VIVANT》系列制作中试用生成工具。谷歌还介绍了怎样在 Gemini 中检查作品里的 SynthID 数字水印。</div>
+<div class="badges"><span class="b b-src">12/23 10:00 回顾</span><span class="b b-src">Google</span></div></a>
+<a class="item" data-source-key="mcp" href="https://github.com/github/github-mcp-server/releases/tag/v2.4.2" id="story-mcp" rel="noopener noreferrer" target="_blank">
+<div class="item-title">GitHub 更新工具接口，助手能追溯一行代码是谁改的</div>
+<div class="item-note">GitHub MCP Server 2.4.2 正式开放逐行追溯功能。管理员还可选择只记工具调用，不把参数和返回正文写进日志，方便排查调用问题时少留一份业务数据。</div>
+<div class="badges"><span class="b b-src">12/22 22:34 发布</span><span class="b b-src">GitHub</span></div></a>
+</section>
+<section aria-label="中国 AI" id="s2">
+<div class="sec-head"><span class="sec-num">02</span><h2 class="sec-title">中国 AI</h2><span class="sec-tag">工业机器人 / 模型权重 / 助手停运</span></div>
+<a class="item" data-source-key="462" href="https://www.ithome.com/1/046/462.htm" id="story-462" rel="noopener noreferrer" target="_blank">
+<div class="item-title">宇树双臂机器人进汽配厂，抓取和重试分开处理</div>
+<div class="item-note">工件在料盘里转了个角度，模型看现场画面，调整手腕朝向。夹爪合拢后，程序读取夹爪数据，决定继续搬运还是重抓。宇树称，换工件时只需为抓取、对位等关键动作补采数据。</div>
+<div class="badges"><span class="b b-src">12/23 18:36 报道</span><span class="b b-cn">IT之家</span></div></a>
+<a class="item" data-source-key="592" href="https://www.ithome.com/1/046/592.htm" id="story-592" rel="noopener noreferrer" target="_blank">
+<div class="item-title">智谱开放 GLM-5.4 权重，距模型首发一个月</div>
+<div class="item-note">这款总参数量为 7540 亿的模型已在 Hugging Face 和魔搭开放权重。智谱在 11 月 23 日发布模型，12 月 2 日上线接口，这次开发者可以下载权重自行部署。</div>
+<div class="badges"><span class="b b-src">12/23 22:53 报道</span><span class="b b-cn">IT之家</span></div></a>
+<a class="item" data-source-key="607" href="https://www.ithome.com/1/046/607.htm" id="story-607" rel="noopener noreferrer" target="_blank">
+<div class="item-title">腾讯 QClaw 停运，仍可备份和迁移数据</div>
+<div class="item-note">12 月 24 日零时起，用户不能再通过微信指挥 QClaw 远程整理电脑文件。9 月公告先停了新用户注册和订阅购买、续费，这次只保留数据备份与迁移。</div>
+<div class="badges"><span class="b b-src">12/24 00:25 报道</span><span class="b b-cn">IT之家</span></div></a>
+</section>
+<section aria-label="GitHub Trending" id="s3">
+<div class="sec-head"><span class="sec-num">03</span><h2 class="sec-title">GitHub Trending</h2><span class="sec-tag">两项日榜 / 一项周榜</span></div>
+<p class="coverage">北京时间 12 月 24 日 09:40 采集。按原榜顺序标注名次，星数为各周期新增，并非历史总数。<br/><a href="https://github.com/trending?since=daily">查看日榜 ↗</a><a href="https://github.com/trending?since=weekly">查看周榜 ↗</a></p>
+<a class="item" data-source-key="ml" href="https://github.com/mlflow/mlflow" id="story-ml" rel="noopener noreferrer" target="_blank">
+<div class="item-title">mlflow/mlflow｜助手答错了，回看它做过的每一步</div>
+<div class="item-note">MLflow 可以记录一次请求的执行过程，再把不同版本的结果放在一起评测。团队能在自己的环境里部署追踪、评测和提示词管理服务。</div>
+<div class="badges"><span class="b b-src">日榜第 1 名</span><span class="b b-src">Python</span><span class="b b-star">日增 14 ★</span></div></a>
+<a class="item" data-source-key="pyd" href="https://github.com/pydantic/pydantic" id="story-pyd" rel="noopener noreferrer" target="_blank">
+<div class="item-title">pydantic/pydantic｜在助手提交工单前，先检查字段</div>
+<div class="item-note">用 Python 类型标注规定必填项和数据类型，就能在写入前发现缺字段或格式错误。比如工单号符合格式，仍需业务系统核对这张工单是否存在。</div>
+<div class="badges"><span class="b b-src">日榜第 2 名</span><span class="b b-src">Python</span><span class="b b-star">日增 34 ★</span></div></a>
+<a class="item" data-source-key="cin" href="https://github.com/Leonxlnx/cinetic" id="story-cin" rel="noopener noreferrer" target="_blank">
+<div class="item-title">Leonxlnx/cinetic｜做完产品演示片，留下能改的代码</div>
+<div class="item-note">Cinetic Studio 帮编程助手把产品简报写成脚本，编排画面、剪辑并检查导出结果。交付物包含成片和源码，下次改产品界面时还能回头编辑。</div>
+<div class="badges"><span class="b b-src">周榜第 1 名</span><span class="b b-src">TypeScript</span><span class="b b-star">周增 9,219 ★</span></div></a>
+</section>
+<section aria-label="峰会访谈" id="s4">
+<div class="sec-head"><span class="sec-num">04</span><h2 class="sec-title">峰会访谈</h2><span class="sec-tag">机器人 / 办公助手 / 智能制造</span></div>
+<a class="item" data-source-key="lev" href="https://www.dwarkesh.com/p/sergey-levine-2" id="story-lev" rel="noopener noreferrer" target="_blank">
+<div class="item-title">莱文：对机器人来说，装宜家家具可能比收拾民宿容易</div>
+<div class="item-note">伯克利教授谢尔盖·莱文解释，家具的零件和步骤相对可预期，客人退房后却什么都可能留下。如果还得有人全程盯着机器人打扫，独立作业的价值就很有限。可从 24 分 17 秒听起。</div>
+<div class="badges"><span class="b b-src">12/23 01:17 访谈</span><span class="b b-src">Dwarkesh Podcast</span></div></a>
+<a class="item" data-source-key="copilot" href="https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why" id="story-copilot" rel="noopener noreferrer" target="_blank">
+<div class="item-title">微软 Copilot 负责人：办公助手先要弄懂工作背景</div>
+<div class="item-note">雅各布·安德鲁（Jacob Andreou）谈到，单靠更聪明的模型，很难改变员工的工作方式。节目从第 9 分钟讨论上下文，随后解释微软为什么把 Office 放进 Copilot。</div>
+<div class="badges"><span class="b b-src">12/23 21:02 访谈</span><span class="b b-src">Lenny’s Podcast</span></div></a>
+<a class="item" data-source-key="harbin" href="https://www.chinanews.com/cj/2026/12-23/10753711.shtml" id="story-harbin" rel="noopener noreferrer" target="_blank">
+<div class="item-title">龙粤产业合作大会：怎样判断智能体有没有帮上忙？</div>
+<div class="item-note">中国信通院副院长魏亮在哈尔滨的主旨演讲中提出，企业要优先挑选价值高的任务，看助手能否从回答问题走到完成工作。会上还发布了黑龙江先进制造业典型案例。</div>
+<div class="badges"><span class="b b-src">12/23 22:02 报道</span><span class="b b-src">中新网</span></div></a>
+</section>
+<section aria-label="AI安全伦理监管" id="s5">
+<div class="sec-head"><span class="sec-num">05</span><h2 class="sec-title">AI安全伦理监管</h2><span class="sec-tag">应急响应 / 举报人保护 / 监管提议</span></div>
+<a class="item" data-source-key="react" href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/" id="story-react" rel="noopener noreferrer" target="_blank">
+<div class="item-title">Cloudflare 应急求助量激增，测试环境成为防守重点</div>
+<div class="item-note">Cloudflare 称，自 12 月 1 日以来，其应急团队收到的求助增长了 3000%。这是求助量，不是全球攻击增幅。团队在多个客户环境中发现，攻击者尤其关注开发、测试和预发布站点。</div>
+<div class="badges"><span class="b b-src">12/23 01:10 发布</span><span class="b b-src">Cloudflare</span></div></a>
+<a class="item" data-source-key="cna" href="https://www.channelnewsasia.com/business/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-6734716" id="story-cna" rel="noopener noreferrer" target="_blank">
+<div class="item-title">美国参议员致信四家科技公司，要求保护举报人</div>
+<div class="item-note">理查德·布卢门撒尔致信 Meta、谷歌、OpenAI 和 SpaceXSI 的负责人，警告企业不得报复举报人，也不得阻挠员工配合国会调查。信件本身没有认定企业已经违规。</div>
+<div class="badges"><span class="b b-src">12/24 01:53 报道</span><span class="b b-src">路透社 · CNA</span></div></a>
+<a class="item" data-source-key="sam" href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" id="story-sam" rel="noopener noreferrer" target="_blank">
+<div class="item-title">奥尔特曼提议设联邦机构，专门监管高风险前沿模型</div>
+<div class="item-note">按他的设想，监管应聚焦少数具备顶尖能力的实验室，以及可能造成灾难性后果的系统。模型要突破共同设定的能力上限，开发者须先提交安全论证。这仍是个人提议。</div>
+<div class="badges"><span class="b b-src">12/24 06:19 报道</span><span class="b b-src">TechCrunch</span></div></a>
+</section>
+<section aria-label="科技商业战略" id="s6">
+<div class="sec-head"><span class="sec-num">06</span><h2 class="sec-title">科技商业战略</h2><span class="sec-tag">汽车制造 / 安全并购 / 芯片投资</span></div>
+<a class="item" data-source-key="lucid" href="https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/" id="story-lucid" rel="noopener noreferrer" target="_blank">
+<div class="item-title">Lucid 把无人出租车和家用车放在同一条产线上</div>
+<div class="item-note">两款 Gravity 共用冲压、涂装和总装流程。出租车版在前翼子板预留摄像头孔位，另装专用线束。Lucid 称，首批供优步服务使用的量产版车辆已运往加州。</div>
+<div class="badges"><span class="b b-src">12/23 22:24 报道</span><span class="b b-src">TechCrunch</span></div></a>
+<a class="item" data-source-key="pan" href="https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders" id="story-pan" rel="noopener noreferrer" target="_blank">
+<div class="item-title">Palo Alto Networks 拟收购 Terra，把持续测试接入安全平台</div>
+<div class="item-note">交易完成后，客户可单独部署 Terra、搭配 Cortex 使用，或委托 Unit 42 运营。公司预计在 2027 财年第三季度交割，仍须满足成交条件。</div>
+<div class="badges"><span class="b b-src">12/23 公告</span><span class="b b-src">Palo Alto Networks</span></div></a>
+<a class="item" data-source-key="619" href="https://www.ithome.com/1/046/619.htm" id="story-619" rel="noopener noreferrer" target="_blank">
+<div class="item-title">SK 海力士计划通过外部基金投资 AI 和半导体</div>
+<div class="item-note">董事会已批准约 13.4 万亿韩元的出资方案，计划在 2027 年分季度缴付现金。公司将通过基金间接投资，这笔钱并非已经支出的建厂费用。</div>
+<div class="badges"><span class="b b-src">12/24 07:25 报道</span><span class="b b-src">IT之家</span></div></a>
+</section>
+<footer>
+<p>选编范围　截至北京时间 2026 年 12 月 24 日 09:44，回看 48 小时。时分按北京时间显示，仅有日期的沿用原文日期。访谈和年度回顾按发布日收录，榜单以采集时为准。</p>
+<p>来源与限制　点击各条查看原文。中国 AI 仅覆盖可核实的公开消息。企业披露的试点效果未经独立复测，开源项目未安装测试，GitHub 实时排名会变化。</p>
+<p class="disc">仅供学习与信息参考，不构成投资或法律建议。</p>
+<a href="./index.html">← 查看历史日报</a>　　<a href="#top">返回顶部 ↑</a>
+</footer></main></body></html>
