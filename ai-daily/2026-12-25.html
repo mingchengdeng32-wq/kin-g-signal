@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>每日 AI 速览 · 2026-12-25</title>
+<style>
+:root{
+  --bg:#07080F; --surface:rgba(255,255,255,.042); --surface-hover:rgba(255,255,255,.075);
+  --border:rgba(201,163,71,.18); --border-subtle:rgba(255,255,255,.07);
+  --gold:#C9A347; --gold-light:#E8C76A; --gold-dim:rgba(201,163,71,.25);
+  --bull:#15B77D; --bear:#E04455; --ice:#4A9EDB; --amber:#F5A623;
+  --text:#E2D9CC; --text-muted:rgba(226,217,204,.55); --text-dim:rgba(226,217,204,.35);
+  --serif:'Noto Serif SC',serif; --sans:'Noto Sans SC',sans-serif; --mono:'JetBrains Mono',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.6;
+  background-image:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(201,163,71,.08),transparent);}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(2rem,5vw,4.5rem) clamp(1.1rem,4vw,2rem) 5rem;}
+header{border-bottom:1px solid var(--border);padding-bottom:1.6rem;margin-bottom:2.4rem;}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.32em;color:var(--gold);text-transform:uppercase;}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2rem,6vw,3.1rem);line-height:1.1;margin:.5rem 0 .7rem;
+  background:linear-gradient(180deg,var(--gold-light),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.sub{color:var(--text-muted);font-size:.92rem;font-family:var(--mono);}
+section{margin-top:2.6rem;}
+.sec-head{display:flex;align-items:baseline;gap:.7rem;margin-bottom:1.1rem;}
+.sec-num{font-family:var(--mono);font-size:.8rem;color:var(--gold-dim);border:1px solid var(--gold-dim);
+  border-radius:4px;padding:.1rem .45rem;color:var(--gold);}
+.sec-title{font-family:var(--serif);font-weight:500;font-size:1.35rem;color:var(--gold-light);}
+.sec-tag{margin-left:auto;font-family:var(--mono);font-size:.68rem;color:var(--text-dim);}
+.item{display:block;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--border-subtle);
+  border-left:2px solid var(--gold-dim);border-radius:8px;padding:.85rem 1.05rem;margin-bottom:.6rem;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease;}
+.item:hover{background:var(--surface-hover);border-left-color:var(--gold);transform:translateX(3px);}
+.item-title{font-weight:500;font-size:1.02rem;color:var(--text);}
+.item-title .cn{color:var(--gold-light);}
+.item-note{color:var(--text-muted);font-size:.86rem;margin-top:.25rem;}
+.badges{margin-top:.45rem;display:flex;gap:.4rem;flex-wrap:wrap;}
+.b{font-family:var(--mono);font-size:.66rem;padding:.08rem .4rem;border-radius:4px;letter-spacing:.03em;}
+.b-src{background:rgba(255,255,255,.05);color:var(--text-dim);}
+.b-hot{background:var(--bear-dim,rgba(224,68,85,.15));color:var(--bear);}
+.b-cn{background:rgba(224,68,85,.13);color:#ff7a88;}
+.b-star{background:rgba(201,163,71,.14);color:var(--gold-light);}
+footer{margin-top:3.5rem;padding-top:1.4rem;border-top:1px solid var(--border-subtle);
+  color:var(--text-dim);font-size:.78rem;font-family:var(--mono);line-height:1.8;}
+footer a{color:var(--text-muted);}
+.disc{color:var(--amber);}
+.coverage{color:var(--text-muted);font-size:.82rem;margin:.65rem 0 1rem;}
+.coverage a{color:var(--gold-light)}
+
+.item,.coverage{overflow-wrap:anywhere}
+@media(max-width:600px){.sec-head{flex-wrap:wrap;gap:.4rem .65rem}.sec-tag{width:100%;margin-left:0;padding-left:2.6rem}.item:hover{transform:none}}
+
+footer,.sub,.b{overflow-wrap:anywhere;max-width:100%}.badges{min-width:0}
+
+.b-src,footer,.sub{color:rgba(226,217,204,.72)}.item-note,.coverage{color:rgba(226,217,204,.78)}.coverage a+a{margin-left:1.3em}.item:target{border-color:var(--gold)}
+</style>
+<style>body{font-family:var(--sans),"Microsoft YaHei",sans-serif}.sec-title,h1{font-family:var(--serif),"SimSun",serif}a.item{overflow-wrap:anywhere}.sec-head{min-width:0}</style><style>:root{--serif:"SimSun",serif;--sans:"Microsoft YaHei",sans-serif;--mono:Consolas,monospace}</style>
+<style>
+:root{--text-muted:#b6b0a7;--text-dim:#9e9993;--sans:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;--serif:"Songti SC","Noto Serif CJK SC",SimSun,serif}
+body{font-size:16px;line-height:1.65}
+.wrap{padding-top:clamp(2rem,5vw,3.4rem)}
+header{margin-bottom:0;padding-bottom:1.25rem}
+h1{margin:.65rem 0 .9rem}
+.sub{font-family:var(--sans);font-size:.9rem}
+.lede{margin:1.4rem 0 1.15rem;padding:.15rem 0 .15rem 1rem;border-left:2px solid var(--gold);font-size:.94rem;color:var(--text-muted)}
+.lede a{display:block;font-size:1.16rem;font-weight:600;color:var(--gold-light);text-decoration:none;margin-bottom:.28rem}
+nav{display:flex;flex-wrap:wrap;gap:.55rem 1.3rem}
+nav a,footer a,.coverage a{color:var(--gold-light);text-underline-offset:.24em}
+nav a{text-decoration:none;font-size:.88rem}
+nav a:hover,.lede a:hover{text-decoration:underline}
+section{margin-top:2.1rem;scroll-margin-top:1.3rem}
+.sec-title{font-weight:700;letter-spacing:.015em}
+.sec-tag{font-family:var(--sans);font-size:.78rem}
+.sec-head{margin-bottom:.9rem}
+.item{margin-bottom:.75rem;padding:.95rem 1.1rem;scroll-margin-top:1.2rem}
+.item-title{font-weight:600;font-size:1.04rem;line-height:1.55}
+.item-note{margin-top:.35rem;font-size:.92rem;line-height:1.8}
+.badges{margin-top:.65rem}
+.b{font-family:var(--sans);font-size:.75rem;padding:.1rem .45rem}
+.b-src{color:var(--text-muted)}
+.coverage,footer{font-family:var(--sans);font-size:.83rem;line-height:1.8}
+.coverage a{display:inline-block;margin-right:1rem}
+footer{margin-top:2.6rem;line-height:1.9}
+footer p{margin-bottom:.6rem}
+@supports(text-wrap:balance){.lede a,.item-title{text-wrap:balance}.item-note{text-wrap:pretty}}
+.item .badges::after{content:"↗";margin-left:auto;align-self:center;font-size:.85rem;line-height:1;color:var(--gold)}
+a:focus-visible{outline:2px solid var(--gold-light);outline-offset:4px}
+@media(max-width:600px){nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.42rem .45rem}
+nav a{font-size:.85rem}.sec-tag{padding-left:0}.item{padding:.85rem .92rem}.sec-title{font-size:1.26rem}
+.item-title{font-size:1rem}.item-note{font-size:.91rem}.lede{padding-left:.8rem}.lede a{font-size:1.06rem}.eyebrow{letter-spacing:.22em}}
+</style>
+<style>@media(max-width:600px){.lede .second{display:block}}</style></head><body><main class="wrap" id="top">
+<header><div class="eyebrow">Daily AI Digest · 每日速览</div><h1>今日 AI 速览</h1>
+<div class="sub">2026-12-25　周五　·　六板块等权　·　共 18 条</div>
+<p class="lede"><a href="#story-smart">“门锁了吗？”和“帮我锁门”<span class="second">是两种不同的权限 ↓</span></a>三星让 ChatGPT 查询门锁状态，却没给它开锁或上锁的权限。给办公助手接入业务系统时，也可以这样拆开问：它能查工单，是否也能批准工单？</p>
+<nav aria-label="跳至板块"><a href="#s1">海外 AI</a><a href="#s2">中国 AI</a><a href="#s3">GitHub</a><a href="#s4">峰会访谈</a><a href="#s5">安全监管</a><a href="#s6">商业战略</a></nav></header>
+<section aria-label="海外 AI" id="s1">
+<div class="sec-head"><span class="sec-num">01</span><h2 class="sec-title">海外 AI</h2><span class="sec-tag">智能家居 / 跨设备助手 / 模型预告</span></div>
+<a class="item" data-source-key="smart" href="https://www.sammobile.com/news/control-smartthings-devices-chatgpt/" id="story-smart" rel="noopener noreferrer" target="_blank">
+<div class="item-title">三星让 ChatGPT 调灯光，门锁只许查状态</div>
+<div class="item-note">连接 SmartThings 后，用户能让 ChatGPT 调暗灯光、打开电视，或运行预设的家庭场景。对智能门锁，测试版插件只显示是否上锁，不能替用户上锁或开锁。</div>
+<div class="badges"><span class="b b-src">12/24 17:31 报道</span><span class="b b-src">SamMobile</span></div></a>
+<a class="item" data-source-key="rabbit" href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update" id="story-rabbit" rel="noopener noreferrer" target="_blank">
+<div class="item-title">Rabbit R1 更新后，能用语音指挥多台电脑上的助手</div>
+<div class="item-note">新版 OS3 允许一个账户连接最多 20 台设备。用户对着 R1 说出任务，各台电脑上的助手就能调用本机文件和应用。助手在本机运行，背后的模型仍可能在云端。</div>
+<div class="badges"><span class="b b-src">12/25 02:00 报道</span><span class="b b-src">The Verge</span></div></a>
+<a class="item" data-source-key="273" href="https://www.ithome.com/1/047/273.htm" id="story-273" rel="noopener noreferrer" target="_blank">
+<div class="item-title">马斯克调整 Grok 4.8 计划，改用循环架构</div>
+<div class="item-note">按马斯克的说法，原本为 4.9 准备的模型将提前用在 4.8 上。它让同一组网络层反复处理输入，增加计算深度。目前模型仍在训练，圣诞节后才计划推出测试版。</div>
+<div class="badges"><span class="b b-src">12/25 09:09 报道</span><span class="b b-src">IT之家</span></div></a>
+</section>
+<section aria-label="中国 AI" id="s2">
+<div class="sec-head"><span class="sec-num">02</span><h2 class="sec-title">中国 AI</h2><span class="sec-tag">无障碍出行 / 内容制作 / 模型训练</span></div>
+<a class="item" data-source-key="blind" href="https://www.chinanews.com.cn/sh/2026/12-24/10754266.shtml" id="story-blind" rel="noopener noreferrer" target="_blank">
+<div class="item-title">导盲机器人不用先走一遍，但使用者仍要练习</div>
+<div class="item-note">山东朱葛机器人在烟台展示了 AI LOOK。它用激光雷达和深度摄像头等传感器边走边判断路线，遇到台阶会提醒使用者。创始人朱清毅说，要独立出行，人和设备还得经过一段时间的磨合。</div>
+<div class="badges"><span class="b b-src">12/24 18:57 报道</span><span class="b b-cn">中新网</span></div></a>
+<a class="item" data-source-key="971" href="https://www.ithome.com/1/046/971.htm" id="story-971" rel="noopener noreferrer" target="_blank">
+<div class="item-title">豆包把剧本、分镜和成片放进同一块工作台</div>
+<div class="item-note">在新增的即梦短剧工作台里，创作者能一边对话改剧本，一边在画布上调整分镜。营销团队则可以贴入抖音视频链接，让工具拆解镜头安排和内容思路。</div>
+<div class="badges"><span class="b b-src">12/24 16:14 报道</span><span class="b b-cn">IT之家</span></div></a>
+<a class="item" data-source-key="237" href="https://www.ithome.com/1/047/237.htm" id="story-237" rel="noopener noreferrer" target="_blank">
+<div class="item-title">潞晨在昇腾集群上跑通世界模型训练和仿真评测</div>
+<div class="item-note">据华为计算披露，潞晨团队用 48 张昇腾卡训练 Cosmos3-Edge。在包含 120 项桌面操作的 RoboLab 仿真评测中，任务成功率从第一轮训练后的 5.67% 升至第 1 万步时的 20%。这不是实际车间的成功率。</div>
+<div class="badges"><span class="b b-src">12/24 23:55 报道</span><span class="b b-cn">IT之家</span></div></a>
+</section>
+<section aria-label="GitHub Trending" id="s3">
+<div class="sec-head"><span class="sec-num">03</span><h2 class="sec-title">GitHub Trending</h2><span class="sec-tag">日榜两项 / 周榜一项</span></div>
+<p class="coverage">北京时间 12 月 25 日 09:40 采集。名次按 GitHub 原榜顺序，星数为相应周期内的新增量。<br/><a href="https://github.com/trending?since=daily">查看日榜 ↗</a><a href="https://github.com/trending?since=weekly">查看周榜 ↗</a></p>
+<a class="item" data-source-key="ui" href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" id="story-ui" rel="noopener noreferrer" target="_blank">
+<div class="item-title">nextlevelbuilder/ui-ux-pro-max-skill｜让编程助手先列出页面设计规则</div>
+<div class="item-note">输入产品类型和使用场景，工具会推荐页面结构、配色和字体。仓库用一家水疗中心举例，把预约按钮放在哪里、哪些地方要查对比度，都写进了设计建议。</div>
+<div class="badges"><span class="b b-src">日榜第 1 名</span><span class="b b-src">Python</span><span class="b b-star">日增 1,251 ★</span></div></a>
+<a class="item" data-source-key="demo" href="https://github.com/google-gemini/demolab" id="story-demo" rel="noopener noreferrer" target="_blank">
+<div class="item-title">google-gemini/demolab｜谷歌公开 Gemini 演示项目的制作方法</div>
+<div class="item-note">团队把查证资料、绘制图表和设计网页拆成可复用的步骤。例如，助手可以先核对原始出处，再把证据画成图，保留便于修改的表格。</div>
+<div class="badges"><span class="b b-src">日榜第 2 名</span><span class="b b-src">JavaScript</span><span class="b b-star">日增 560 ★</span></div></a>
+<a class="item" data-source-key="argus" href="https://github.com/Ray-lea/Argus" id="story-argus" rel="noopener noreferrer" target="_blank">
+<div class="item-title">Ray-lea/Argus｜电脑刚才卡了一下，哪个进程最忙？</div>
+<div class="item-note">这款 Windows 任务管理器默认保留 30 天的资源记录。点一下曲线上的峰值，就能回看当时最忙的进程。本机 AI 助手也能只读查询，但这个接口默认关闭。</div>
+<div class="badges"><span class="b b-src">周榜第 8 名</span><span class="b b-src">Rust</span><span class="b b-star">周增 11,887 ★</span></div></a>
+</section>
+<section aria-label="峰会访谈" id="s4">
+<div class="sec-head"><span class="sec-num">04</span><h2 class="sec-title">峰会访谈</h2><span class="sec-tag">企业管理 / 制造业发布会 / 投资人对谈</span></div>
+<a class="item" data-source-key="lenovo" href="https://www.yicai.com/news/103505745.html" id="story-lenovo" rel="noopener noreferrer" target="_blank">
+<div class="item-title">联想阿木：员工的经验被 AI 反复调用，绩效怎么算？</div>
+<div class="item-note">一名员工把工作方法教给系统，其他部门也能拿来用。联想中国首席战略官阿木认为，若只按这名员工当期完成的任务计奖，就忽略了这份经验持续为同事创造的价值。</div>
+<div class="badges"><span class="b b-src">12/24 19:23 发言报道</span><span class="b b-src">第一财经</span></div></a>
+<a class="item" data-source-key="gd" href="https://www.chinanews.com.cn/cj/2026/12-24/10754190.shtml" id="story-gd" rel="noopener noreferrer" target="_blank">
+<div class="item-title">广东发布会明确两个节点：先数字化，再用 AI</div>
+<div class="item-note">副省长王胜介绍，广东的目标是到 2027 年底让全省规模以上工业企业全部实现数字化转型，2028 年底实现 AI 应用全覆盖。省里将支持面向传统制造业的专用模型和工业智能体研发。</div>
+<div class="badges"><span class="b b-src">12/24 17:02 发布会报道</span><span class="b b-src">中新社</span></div></a>
+<a class="item" data-source-key="nbim" href="https://shows.acast.com/in-good-company-with-nicolai-tangen/episodes/masayoshi-son-superintelligence-open-source-risks-and-lesson" id="story-nbim" rel="noopener noreferrer" target="_blank">
+<div class="item-title">孙正义谈开源模型：出了问题，谁来负责？</div>
+<div class="item-note">软银创始人孙正义和挪威央行投资管理公司首席执行官尼古拉·唐根对谈。他担心模型开放后无人承担后果，也借互联网泡沫时期的经历，解释自己怎样权衡今天的 AI 投资风险。</div>
+<div class="badges"><span class="b b-src">12/23 12:00 访谈上线</span><span class="b b-src">In Good Company</span></div></a>
+</section>
+<section aria-label="AI安全伦理监管" id="s5">
+<div class="sec-head"><span class="sec-num">05</span><h2 class="sec-title">AI安全伦理监管</h2><span class="sec-tag">内部审查 / 旁观者隐私 / 分类监管</span></div>
+<a class="item" data-source-key="poem" href="https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident" id="story-poem" rel="noopener noreferrer" target="_blank">
+<div class="item-title">OpenAI 复盘：监控看到了变化，为什么没交给人复核？</div>
+<div class="item-note">OpenAI 称，员工改动了实验环境。监控发现自动审查被关闭，却因员工明确要求这样做，没把它当成模型异常上报。这项改动仍违反实验规定。公司已在更严格的条件下恢复 EIM-1 内部测试。</div>
+<div class="badges"><span class="b b-src">12/24 18:50 报道</span><span class="b b-src">The Verge</span></div></a>
+<p class="coverage">延伸核对：<a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">OpenAI 事件调查原文（12 月 23 日更新）↗</a></p>
+<a class="item" data-source-key="court" href="https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden" id="story-court" rel="noopener noreferrer" target="_blank">
+<div class="item-title">荷兰法院发布临时禁令，Meta 眼镜不能再在当地销售</div>
+<div class="item-note">法院认为，录制时闪烁的指示灯不足以让旁人察觉。临时裁定禁止 Meta 在荷兰销售涉案眼镜，也禁止其使用拍到荷兰居民的影像训练 AI。</div>
+<div class="badges"><span class="b b-src">12/24 法院公告</span><span class="b b-src">阿姆斯特丹地方法院</span></div></a>
+<a class="item" data-source-key="gzc1" href="https://www.gz.gov.cn/zt/gzlfzgzld/gzld/content/post_11168382.html" id="story-gzc1" rel="noopener noreferrer" target="_blank">
+<div class="item-title">广州解读 AI 新产品监管规则，相关条例明年元旦施行</div>
+<div class="item-note">《广州市人工智能发展促进条例》要求分类分级监管。遇到尚无明确准入规则的产品，监管部门既不能一概禁止，也不能放任不管。执法部门可以设置观察期，先提醒、劝导。</div>
+<div class="badges"><span class="b b-src">12/24 10:09 报道</span><span class="b b-src">广州日报 · 广州市政府网</span></div></a>
+</section>
+<section aria-label="科技商业战略" id="s6">
+<div class="sec-head"><span class="sec-num">06</span><h2 class="sec-title">科技商业战略</h2><span class="sec-tag">芯片合作 / 汽车订阅 / 出版业</span></div>
+<a class="item" data-source-key="180" href="https://www.ithome.com/1/047/180.htm" id="story-180" rel="noopener noreferrer" target="_blank">
+<div class="item-title">瑞萨给人形机器人做芯片，也准备在自家工厂试用</div>
+<div class="item-note">瑞萨与日本机器人企业 Atom 签署合作备忘录。Atom 将测试瑞萨芯片，瑞萨则计划让机器人在半导体工厂试做物料搬运和设备检查。是否正式投入生产，要看试用结果。</div>
+<div class="badges"><span class="b b-src">12/24 19:37 报道</span><span class="b b-src">IT之家</span></div></a>
+<a class="item" data-source-key="cab" href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/" id="story-cab" rel="noopener noreferrer" target="_blank">
+<div class="item-title">特斯拉交付首辆私人 Cybercab，买车后还要付月费</div>
+<div class="item-note">特斯拉向部分个人客户报价 29,990 美元，另收每月 299 美元订阅费。即便拿到车，车主也只能在特斯拉无人出租车服务获准运营的区域内使用。</div>
+<div class="badges"><span class="b b-src">12/24 03:27 报道</span><span class="b b-src">TechCrunch</span></div></a>
+<a class="item" data-source-key="meta" href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes" id="story-meta" rel="noopener noreferrer" target="_blank">
+<div class="item-title">读者看完 AI 答案，还会点进出版商的网站吗？</div>
+<div class="item-note">《创业家》杂志与 Meta 的版权诉讼公开了更多内部讨论。文件显示，Meta 员工曾担心直接给出答案会分走网站流量。至于公司是否有意阻止读者访问原文，仍是原告的指控。</div>
+<div class="badges"><span class="b b-src">12/24 21:08 报道</span><span class="b b-src">The Verge</span></div></a>
+</section>
+<footer>
+<p>选编范围　截至北京时间 2026 年 12 月 25 日 09:46，回看 48 小时。报道、访谈按原文发布时刻收录，时分已换算为北京时间；仅标日期的公告沿用当地日期。榜单以采集时为准。</p>
+<p>来源与限制　点击标题查看原文。中国 AI 仅覆盖可核实的公开消息。企业披露的测试结果未经独立复测，开源项目未安装试用。访谈中的判断属于发言者个人观点。</p>
+<p class="disc">仅供学习与信息参考，不构成投资或法律建议。</p>
+<a href="./index.html">← 查看历史日报</a>　　<a href="#top">返回顶部 ↑</a>
+</footer></main></body></html>
