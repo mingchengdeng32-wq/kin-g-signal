@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>每日 AI 速览 · 2027-01-01</title>
+<style>
+:root{
+  --bg:#07080F; --surface:rgba(255,255,255,.042); --surface-hover:rgba(255,255,255,.075);
+  --border:rgba(201,163,71,.18); --border-subtle:rgba(255,255,255,.07);
+  --gold:#C9A347; --gold-light:#E8C76A; --gold-dim:rgba(201,163,71,.25);
+  --bull:#15B77D; --bear:#E04455; --ice:#4A9EDB; --amber:#F5A623;
+  --text:#E2D9CC; --text-muted:rgba(226,217,204,.55); --text-dim:rgba(226,217,204,.35);
+  --serif:'Noto Serif SC',serif; --sans:'Noto Sans SC',sans-serif; --mono:'JetBrains Mono',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.6;
+  background-image:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(201,163,71,.08),transparent);}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(2rem,5vw,4.5rem) clamp(1.1rem,4vw,2rem) 5rem;}
+header{border-bottom:1px solid var(--border);padding-bottom:1.6rem;margin-bottom:2.4rem;}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.32em;color:var(--gold);text-transform:uppercase;}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2rem,6vw,3.1rem);line-height:1.1;margin:.5rem 0 .7rem;
+  background:linear-gradient(180deg,var(--gold-light),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;}
+.sub{color:var(--text-muted);font-size:.92rem;font-family:var(--mono);}
+section{margin-top:2.6rem;}
+.sec-head{display:flex;align-items:baseline;gap:.7rem;margin-bottom:1.1rem;}
+.sec-num{font-family:var(--mono);font-size:.8rem;color:var(--gold-dim);border:1px solid var(--gold-dim);
+  border-radius:4px;padding:.1rem .45rem;color:var(--gold);}
+.sec-title{font-family:var(--serif);font-weight:500;font-size:1.35rem;color:var(--gold-light);}
+.sec-tag{margin-left:auto;font-family:var(--mono);font-size:.68rem;color:var(--text-dim);}
+.item{display:block;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--border-subtle);
+  border-left:2px solid var(--gold-dim);border-radius:8px;padding:.85rem 1.05rem;margin-bottom:.6rem;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease;}
+.item:hover{background:var(--surface-hover);border-left-color:var(--gold);transform:translateX(3px);}
+.item-title{font-weight:500;font-size:1.02rem;color:var(--text);}
+.item-title .cn{color:var(--gold-light);}
+.item-note{color:var(--text-muted);font-size:.86rem;margin-top:.25rem;}
+.badges{margin-top:.45rem;display:flex;gap:.4rem;flex-wrap:wrap;}
+.b{font-family:var(--mono);font-size:.66rem;padding:.08rem .4rem;border-radius:4px;letter-spacing:.03em;}
+.b-src{background:rgba(255,255,255,.05);color:var(--text-dim);}
+.b-hot{background:var(--bear-dim,rgba(224,68,85,.15));color:var(--bear);}
+.b-cn{background:rgba(224,68,85,.13);color:#ff7a88;}
+.b-star{background:rgba(201,163,71,.14);color:var(--gold-light);}
+footer{margin-top:3.5rem;padding-top:1.4rem;border-top:1px solid var(--border-subtle);
+  color:var(--text-dim);font-size:.78rem;font-family:var(--mono);line-height:1.8;}
+footer a{color:var(--text-muted);}
+.disc{color:var(--amber);}
+.coverage{color:var(--text-muted);font-size:.82rem;margin:.65rem 0 1rem;}
+.coverage a{color:var(--gold-light)}
+.item,.coverage{overflow-wrap:anywhere}
+@media(max-width:600px){.sec-head{flex-wrap:wrap;gap:.4rem .65rem}.sec-tag{width:100%;margin-left:0;padding-left:2.6rem}.item:hover{transform:none}}
+footer,.sub,.b{overflow-wrap:anywhere;max-width:100%}.badges{min-width:0}
+.b-src,footer,.sub{color:rgba(226,217,204,.72)}.item-note,.coverage{color:rgba(226,217,204,.78)}.coverage a+a{margin-left:1.3em}.item:target{border-color:var(--gold)}
+</style>
+<style>body{font-family:var(--sans),"Microsoft YaHei",sans-serif}.sec-title,h1{font-family:var(--serif),"SimSun",serif}a.item{overflow-wrap:anywhere}.sec-head{min-width:0}</style><style>:root{--serif:"SimSun",serif;--sans:"Microsoft YaHei",sans-serif;--mono:Consolas,monospace}</style>
+<style>
+:root{--text-muted:#b6b0a7;--text-dim:#9e9993;--sans:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;--serif:"Songti SC","Noto Serif CJK SC",SimSun,serif}
+body{font-size:16px;line-height:1.65}
+.wrap{padding-top:clamp(2rem,5vw,3.4rem)}
+header{margin-bottom:0;padding-bottom:1.25rem}
+h1{margin:.65rem 0 .9rem}
+.sub{font-family:var(--sans);font-size:.9rem}
+.lede{margin:1.4rem 0 1.15rem;padding:.15rem 0 .15rem 1rem;border-left:2px solid var(--gold);font-size:.94rem;color:var(--text-muted)}
+.lede a{display:block;font-size:1.16rem;font-weight:600;color:var(--gold-light);text-decoration:none;margin-bottom:.28rem}
+nav{display:flex;flex-wrap:wrap;gap:.55rem 1.3rem}
+nav a,footer a,.coverage a{color:var(--gold-light);text-underline-offset:.24em}
+nav a{text-decoration:none;font-size:.88rem}
+nav a:hover,.lede a:hover{text-decoration:underline}
+section{margin-top:2.1rem;scroll-margin-top:1.3rem}
+.sec-title{font-weight:700;letter-spacing:.015em}
+.sec-tag{font-family:var(--sans);font-size:.78rem}
+.sec-head{margin-bottom:.9rem}
+.item{margin-bottom:.75rem;padding:.95rem 1.1rem;scroll-margin-top:1.2rem}
+.item-title{font-weight:600;font-size:1.04rem;line-height:1.55}
+.item-note{margin-top:.35rem;font-size:.92rem;line-height:1.8}
+.badges{margin-top:.65rem}
+.b{font-family:var(--sans);font-size:.75rem;padding:.1rem .45rem}
+.b-src{color:var(--text-muted)}
+.coverage,footer{font-family:var(--sans);font-size:.83rem;line-height:1.8}
+.coverage a{display:inline-block;margin-right:1rem}
+footer{margin-top:2.6rem;line-height:1.9}
+footer p{margin-bottom:.6rem}
+@supports(text-wrap:balance){.lede a,.item-title{text-wrap:balance}.item-note{text-wrap:pretty}}
+.item .badges::after{content:"↗";margin-left:auto;align-self:center;font-size:.85rem;line-height:1;color:var(--gold)}
+a:focus-visible{outline:2px solid var(--gold-light);outline-offset:4px}
+@media(max-width:600px){nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.42rem .45rem}
+nav a{font-size:.85rem}.sec-tag{padding-left:0}.item{padding:.85rem .92rem}.sec-title{font-size:1.26rem}
+.item-title{font-size:1rem}.item-note{font-size:.91rem}.lede{padding-left:.8rem}.lede a{font-size:1.06rem}.eyebrow{letter-spacing:.22em}}
+</style>
+<style>@media(max-width:600px){.lede .second{display:block}}</style><style>.lede .second{display:inline}@media(max-width:600px){.lede .second{display:block}}.badges{flex-wrap:wrap}.coverage a{overflow-wrap:anywhere;max-width:100%}</style></head><body><main class="wrap" id="top">
+<header><div class="eyebrow">Daily AI Digest · 每日速览</div><h1>今日 AI 速览</h1>
+<div class="sub">2027-01-01　周五　·　六板块等权　·　共 18 条</div>
+<p class="lede"><a href="#story-dec45">只换了两处名字，AI 检测结果就翻转了 ↓</a>把声明里的两个“Claude”换成“Chrome”，同一款检测工具就把“100% AI”改判成了“100% 人工”。<strong>编辑建议：</strong>如果一篇稿件的署名引发争议，先看草稿和修订记录，再请作者说明写作过程。单凭检测分数，无法认定谁写了稿子。</p>
+<nav aria-label="跳至板块"><a href="#s1">海外 AI</a><a href="#s2">中国 AI</a><a href="#s3">GitHub</a><a href="#s4">峰会访谈</a><a href="#s5">安全监管</a><a href="#s6">商业战略</a></nav></header>
+<section aria-label="海外 AI" id="s1">
+<div class="sec-head"><span class="sec-num">01</span><h2 class="sec-title">海外 AI</h2><span class="sec-tag">模型测试 / 接口计费 / 手机相机</span></div>
+<a class="item" data-source-key="ver95" href="https://spacexsi.com/news/grok-5" id="story-ver95" rel="noopener noreferrer" target="_blank">
+<div class="item-title">Grok 5 开放测试申请，工程演示把曼哈顿搬进了模拟城市</div>
+<div class="item-note">团队用照片、激光雷达和城市数据重建了超过 4.5 万栋建筑，还让车辆按信号灯通行。据官方介绍，模型在一次会话中调度了 2.9 万个智能体，连地铁也能乘坐。</div>
+<div class="badges"><span class="b b-src">12/31 公告</span><span class="b b-src">SpaceX Super Intelligence</span></div></a>
+<a class="item" data-source-key="n53" href="https://www.ithome.com/1/050/618.htm" id="story-n53" rel="noopener noreferrer" target="_blank">
+<div class="item-title">Gemini 3.8 Flash 和 3.6 Flash 优惠到期，标准档价格翻倍</div>
+<div class="item-note">按 Google 公布的 1 月 1 日价目表，每百万词元输入从 0.75 美元调至 1.50 美元，输出从 3.75 美元调至 7.50 美元。估算账单时，别漏掉计入输出的思考词元。</div>
+<div class="badges"><span class="b b-src">12/31 19:39 报道</span><span class="b b-src">IT之家</span></div></a>
+<a class="item" data-source-key="ver101" href="https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature" id="story-ver101" rel="noopener noreferrer" target="_blank">
+<div class="item-title">Google 将从两代 Pixel 手机中移除 AI 拍照指导</div>
+<div class="item-note">Google 通知用户，Pixel 10 和 11 系列的相机应用将于 1 月 31 日自动移除 Camera Coach，无需手动操作。公司向媒体解释，这项功能用的人不多。</div>
+<div class="badges"><span class="b b-src">12/30 19:00 报道</span><span class="b b-src">The Verge</span></div></a>
+<p class="coverage"><a data-source-key="gprice" href="https://ai.google.dev/gemini-api/docs/pricing?hl=en" rel="noopener noreferrer" target="_blank">查阅 Google 官方价目表：标准档、批量与缓存费用 ↗</a></p></section>
+<section aria-label="中国 AI" id="s2">
+<div class="sec-head"><span class="sec-num">02</span><h2 class="sec-title">中国 AI</h2><span class="sec-tag">推理速度 / 开放模型 / 机器人触觉</span></div>
+<a class="item" data-source-key="n31" href="https://www.ithome.com/1/050/668.htm" id="story-n31" rel="noopener noreferrer" target="_blank">
+<div class="item-title">华为测出每秒 5,078 个词元，为什么单个用户看不到这个速度？</div>
+<div class="item-note">在双机 16 卡、128K 输入、1K 输出且缓存全命中的条件下，昇腾 Atlas 650E 运行 DeepSeek-V4.1-Flash，测的是每张卡合计的解码量。另一次缓存复用率为 90% 的端到端测试中，单用户每秒输出超过 120 个词元。</div>
+<div class="badges"><span class="b b-src">12/31 23:33 报道</span><span class="b b-cn">IT之家</span></div></a>
+<a class="item" data-source-key="xing" href="https://huggingface.co/XingChen-AGI/Xing4.1-Flash" id="story-xing" rel="noopener noreferrer" target="_blank">
+<div class="item-title">中国电信开放 Xing4.1-Flash，原生支持百万词元上下文</div>
+<div class="item-note">星辰团队用 8,192 张昇腾 910C 和 MindSpore 训练这款编程模型。它共有 2,850 亿个参数，处理每个词元时只激活其中 170 亿个，适合需要反复查阅大量代码的任务。</div>
+<div class="badges"><span class="b b-src">12/30 15:27 模型库创建</span><span class="b b-cn">中国电信 · 星辰</span></div></a>
+<a class="item" data-source-key="n128" href="https://www.ithome.com/1/050/112.htm" id="story-n128" rel="noopener noreferrer" target="_blank">
+<div class="item-title">教机器人拧瓶盖，纬钛把手指打滑的瞬间也录了下来</div>
+<div class="item-note">VT-TacGlove 手套同步记录指尖接触图像、手掌压力和手部姿态。与第一视角视频配合，工人可以直接示范双手操作，不用先把机器人搬到工位。</div>
+<div class="badges"><span class="b b-src">12/31 10:03 报道</span><span class="b b-cn">IT之家</span></div></a>
+</section>
+<section aria-label="GitHub Trending" id="s3">
+<div class="sec-head"><span class="sec-num">03</span><h2 class="sec-title">GitHub Trending</h2><span class="sec-tag">游戏美术 / 文档解析 / 新闻筛选</span></div>
+<p class="coverage">北京时间 01/01 10:38 采集。名次按原榜顺序，星数为对应周期新增量。<br/><a data-source-key="daily" href="https://github.com/trending?since=daily" rel="noopener noreferrer" target="_blank">查看日榜 ↗</a><a data-source-key="weekly" href="https://github.com/trending?since=weekly" rel="noopener noreferrer" target="_blank">查看周榜 ↗</a></p><a class="item" data-source-key="daily0" href="https://github.com/0x0funky/agent-sprite-forge" id="story-daily0" rel="noopener noreferrer" target="_blank">
+<div class="item-title">0x0funky/agent-sprite-forge：从角色动作画到可玩的小游戏</div>
+<div class="item-note">向编程助手描述角色和画风，它能生成二维角色、动作和地图。把素材放进浏览器里的小游戏，就可以直接看角色跑动时是否连贯。</div>
+<div class="badges"><span class="b b-star">日榜第 1 · 今日 +1,260 ★</span><span class="b b-src">01/01 10:38 采集</span><span class="b b-src">Python</span></div></a>
+<a class="item" data-source-key="daily3" href="https://github.com/opendatalab/MinerU" id="story-daily3" rel="noopener noreferrer" target="_blank">
+<div class="item-title">opendatalab/MinerU：把扫描件里的表格和公式交给模型读</div>
+<div class="item-note">它能识别扫描页上的文字，提取表格、公式和插图，输出 Markdown 或结构化的 JSON。查阅长报告时，还能按章节读取，回到原页核对数字。</div>
+<div class="badges"><span class="b b-star">日榜第 4 · 今日 +968 ★</span><span class="b b-src">01/01 10:38 采集</span><span class="b b-src">Python</span></div></a>
+<a class="item" data-source-key="weekly0" href="https://github.com/Thysrael/Horizon" id="story-weekly0" rel="noopener noreferrer" target="_blank">
+<div class="item-title">Thysrael/Horizon：技术文章和突发新闻，分两套标准筛选</div>
+<div class="item-note">把订阅源、论坛和 GitHub 的消息放在一起，按阅读目的设置评分标准和入选分数。重复报道会合并，还能保留社区讨论，生成中英文简报。</div>
+<div class="badges"><span class="b b-star">周榜第 1 · 本周 +8,402 ★</span><span class="b b-src">01/01 10:38 采集</span><span class="b b-src">Python</span></div></a>
+</section>
+<section aria-label="峰会访谈" id="s4">
+<div class="sec-head"><span class="sec-num">04</span><h2 class="sec-title">峰会 · 访谈</h2><span class="sec-tag">机房备料 / 智能体监控 / 温室草莓</span></div>
+<a class="item" data-source-key="ho" href="https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical" id="story-ho" rel="noopener noreferrer" target="_blank">
+<div class="item-title">OpenAI 硬件负责人：建机房也得让模型算一算螺丝够不够</div>
+<div class="item-note">Richard Ho 说，团队用模型预估机架螺丝、连接器和光通信器件的需求。芯片即使按期到货，供电、散热和互连没配齐，整座机房也很难如期投入使用。</div>
+<div class="badges"><span class="b b-src">12/31 00:25 专访</span><span class="b b-src">Semafor</span></div></a>
+<a class="item" data-source-key="cog" href="https://bringnoise.com/s/the-cognitive-revolution/e/the-cognitive-revolution-56/transcript" id="story-cog" rel="noopener noreferrer" target="_blank">
+<div class="item-title">一道警报没响，能断言智能体已经逃过所有监控吗？</div>
+<div class="item-note">节目第 7 分钟起讨论评测机构 METR 的测试：把模拟异常操作的记录送进监控系统。主持人提醒，这能检验一层警报是否奏效，但不能证明同样的操作能通过后续所有检查。</div>
+<div class="badges"><span class="b b-src">12/31 00:48 节目</span><span class="b b-src">The Cognitive Revolution</span></div></a>
+<a class="item" data-source-key="berry" href="https://bringnoise.com/s/this-week-in-startups/e/this-week-in-startups-2375/transcript" id="story-berry" rel="noopener noreferrer" target="_blank">
+<div class="item-title">用 AI 帮温室选草莓品种，除了甜不甜还要看什么？</div>
+<div class="item-note">Heritable 负责人 Brad Zamft 在第 3 分 33 秒谈到加拿大安大略省的温室项目。团队把口味、产量、抗病性和用水量一起交给模型比较，再挑出适合当地温室的品种。</div>
+<div class="badges"><span class="b b-src">12/31 01:00 访谈</span><span class="b b-src">This Week in Startups</span></div></a>
+</section>
+<section aria-label="AI安全伦理监管" id="s5">
+<div class="sec-head"><span class="sec-num">05</span><h2 class="sec-title">AI 安全 · 伦理 · 监管</h2><span class="sec-tag">文本检测 / 穿戴设备 / 代码失窃调查</span></div>
+<a class="item" data-source-key="dec45" href="https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/" id="story-dec45" rel="noopener noreferrer" target="_blank">
+<div class="item-title">两处 Claude 换成 Chrome，Pangram 对作者的判断完全反转</div>
+<div class="item-note">一名用户拿同一份声明做对照，两次检测分别显示“100% AI”和“100% 人工”。Pangram 负责人表示，可能需要补充包含新术语的人类写作样本。这个个案不能用来估算整体误判率。</div>
+<div class="badges"><span class="b b-src">12/31 20:33 报道</span><span class="b b-src">The Decoder</span></div></a>
+<a class="item" data-source-key="n36" href="https://www.ithome.com/1/050/653.htm" id="story-n36" rel="noopener noreferrer" target="_blank">
+<div class="item-title">工信部：智能穿戴设备进网检测也要看能否保护旁人信息</div>
+<div class="item-note">12 月 31 日公开报道的通知落款为 12 月 21 日。预装智能体的设备要评估运行、用户权益和涉诈风险；检测机构还要验证周边人员信息保护和管理端应用安全。</div>
+<div class="badges"><span class="b b-src">12/31 21:21 披露</span><span class="b b-src">IT之家 · 附通知全文</span></div></a>
+<a class="item" data-source-key="ver88" href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi" id="story-ver88" rel="noopener noreferrer" target="_blank">
+<div class="item-title">据报道，美国联邦调查局介入 Gemini 代码失窃案</div>
+<div class="item-note">The Verge 援引《金融时报》的知情人士消息。Google 此前确认，两款 Gemini 4 模型的部分代码遭复制，正与执法部门合作。现有信息仍不足以确认模型权重是否也被盗。</div>
+<div class="badges"><span class="b b-src">12/30 22:28 跟进</span><span class="b b-src">The Verge</span></div></a>
+</section>
+<section aria-label="科技商业战略" id="s6">
+<div class="sec-head"><span class="sec-num">06</span><h2 class="sec-title">科技商业 · 战略</h2><span class="sec-tag">空管软件 / 算力租赁 / 聚变发电</span></div>
+<a class="item" data-source-key="tc58" href="https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/" id="story-tc58" rel="noopener noreferrer" target="_blank">
+<div class="item-title">美国联邦航空管理局拿到空管软件供应商的认股权证</div>
+<div class="item-note">空管软件公司 ASI 已是该机构的承包商。据报道，权证最多对应公司 10% 的股份，签约时无需付款，机构也没有行权义务。拿到购买权不等于已经持股。</div>
+<div class="badges"><span class="b b-src">01/01 08:27 报道</span><span class="b b-src">TechCrunch</span></div></a>
+<a class="item" data-source-key="ver99" href="https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing" id="story-ver99" rel="noopener noreferrer" target="_blank">
+<div class="item-title">英伟达为什么既卖芯片给算力租赁商，又向它们租算力？</div>
+<div class="item-note">以 CoreWeave 为例，英伟达同时是供应商、股东和客户。The Verge 分析，扶持更多租赁商能减少少数云巨头压价的空间，但也让小公司的融资和订单更依赖同一家企业。</div>
+<div class="badges"><span class="b b-src">12/30 21:00 分析</span><span class="b b-src">The Verge</span></div></a>
+<a class="item" data-source-key="tc94" href="https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/" id="story-tc94" rel="noopener noreferrer" target="_blank">
+<div class="item-title">聚变发电公司 Starforge 想让首台样机就能当产品卖</div>
+<div class="item-note">团队从设计之初就考虑零部件能否量产、设备是否方便维修，希望省去从实验装置到商用机组的重复建设。计划中的单机发电功率为 250 兆瓦，尚非实际发电成绩。</div>
+<div class="badges"><span class="b b-src">01/01 00:10 报道</span><span class="b b-src">TechCrunch</span></div></a>
+</section>
+<footer>
+<p>收录时间　截至北京时间 2027 年 01 月 01 日 10:41，回看 48 小时。按公告、报道、模型库创建、节目上线或榜单采集时间收录，事件可能更早。Grok 5 采用官网标注日期，其余时间均为北京时间。</p>
+<p>来源与限制　点击各条查看原文、项目或节目转写。中国 AI 仅覆盖可核实的公开资料。节目观点归发言者，厂商测试未经独立复测，开源项目未安装试用。</p>
+<p class="disc">仅供学习与信息参考，不构成投资或法律建议。</p>
+<a href="./index.html">← 查看历史日报</a>　　<a href="#top">返回顶部 ↑</a>
+</footer></main></body></html>
